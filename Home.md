@@ -1,1 +1,1 @@
-Welcome to the romcollectionbrowser wiki!
+Welcome
