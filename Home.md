@@ -8,7 +8,7 @@
 <b>Current test version:</b> n.a.<br>
 <br>
 <br>
-<b>Documentation:</b> <a href='http://code.google.com/p/romcollectionbrowser/wiki/Welcome?tm=6'>http://code.google.com/p/romcollectionbrowser/wiki/Welcome?tm=6</a>
+<b>Documentation:</b> <a href='https://github.com/maloep/romcollectionbrowser/wiki'>https://github.com/maloep/romcollectionbrowser/wiki</a>
 <br>
 <br>
 <b>XBMC Forum thread:</b> <a href='http://forum.xbmc.org/showthread.php?t=70115'>http://forum.xbmc.org/showthread.php?t=70115</a>
