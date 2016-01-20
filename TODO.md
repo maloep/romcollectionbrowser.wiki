@@ -1,7 +1,13 @@
 This TODO list / roadmap is a working document. It will change quite frequently as I am always adding, removing or reordering issues that I want to work on for the next release. If you made a request or reported an issue that you don't find on the list please remind me because chances are that I just forgot to add it.
 
+# wiki #
+  * move images
+  * remove .md
+  * side menu
+  * toc
+
 # this release #
-> X**'Game Boy Advance' and not 'Game Boy Advanced' in autoconfig
+X  * 'Game Boy Advance' and not 'Game Boy Advanced' in autoconfig
   * dummyGUI instance has no attribute 'xbmcversionNo'
   * disable screensaver before launching roms
   * escape xml characters before writing files (nfo, ...)
