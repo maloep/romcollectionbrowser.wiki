@@ -1,6 +1,6 @@
 
 
-![./images/screen_addonsettings_browse_2.1.2.jpg](.images/screen_addonsettings_browse_2.1.2.jpg)
+![./images/screen_addonsettings_browse_2.1.2.jpg](./images/screen_addonsettings_browse_2.1.2.jpg)
 
 You can access RCBs global settings via the context menu in XBMCs addons list or the context menu inside RCB (press C on the keyboard or menu on the remote to access the context menu).
 
