@@ -1,6 +1,6 @@
 
 
-![https://romcollectionbrowser.googlecode.com/svn/wiki/screenshots/screen_addonsettings_launch_2.0.12.jpg](https://romcollectionbrowser.googlecode.com/svn/wiki/screenshots/screen_addonsettings_launch_2.0.12.jpg)
+![./images/screen_addonsettings_launch_2.0.12.jpg](./images/screen_addonsettings_launch_2.0.12.jpg)
 
 You can access RCBs global settings via the context menu in addons / scripts list in XBMC (press C on the keyboard).
 

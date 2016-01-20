@@ -1,10 +1,10 @@
 
 
-![http://romcollectionbrowser.googlecode.com/files/screen_editofflinescrapers_1.1.1.jpg](http://romcollectionbrowser.googlecode.com/files/screen_editofflinescrapers_1.1.1.jpg)
+![./images/screen_editofflinescrapers_1.1.1.jpg](./images/screen_editofflinescrapers_1.1.1.jpg)
 
-With this dialog you can edit offline scrapers. Offline scrapers are used to import local available game descriptions. They always consist of one or more game description file(s) and a parser file. The game description file(s) contain the game info that you want to import (name, release year, publisher, ...), the parser file tells RCB how to parse the description file. After adding new scrapers with this dialog you can select the scraper in the ["Edit Rom Collection" dialog](EditRomCollectionImportGameData.md) or ["Import games" dialog](ImportGames.md).
+With this dialog you can edit offline scrapers. Offline scrapers are used to import local available game descriptions. They always consist of one or more game description file(s) and a parser file. The game description file(s) contain the game info that you want to import (name, release year, publisher, ...), the parser file tells RCB how to parse the description file. After adding new scrapers with this dialog you can select the scraper in the ["Edit Rom Collection" dialog](EditRomCollectionImportGameData) or ["Import games" dialog](ImportGames).
 
-You will find some pre-built sets of game descriptions and parsers [here](UseOfflineGameDescriptions.md).
+You will find some pre-built sets of game descriptions and parsers [here](UseOfflineGameDescriptions).
 
 # Scraper #
 Select the scraper that you want to edit. If there is no scraper available the box will just conatin a "None" entry.
@@ -26,7 +26,7 @@ Usually just the name of the description file. In "Use description per game"-mod
 Path to the file that tells RCB how to parse the description file(s).
 
 # Search game by crc #
-In "One description file for all games"-scenario the description file may contain crc values to perform the matching between your rom files and the game descriptions. RCB can compute the crc values of your roms and uses this to search for the corresponding game description in your description file. Set this option to "True" if your description files support crc values (e.g. most game descriptions listed [here](UseOfflineGameDescriptions.md) support crc values).
+In "One description file for all games"-scenario the description file may contain crc values to perform the matching between your rom files and the game descriptions. RCB can compute the crc values of your roms and uses this to search for the corresponding game description in your description file. Set this option to "True" if your description files support crc values (e.g. most game descriptions listed [here](UseOfflineGameDescriptions) support crc values).
 
 # Use foldername as crc #
 Compare the crc value in the description file with the foldername of the current rom file. May be used in some special cases when you can't rely on rom filenames and computing crc values is not possible, too (e.g. Xbox game files are all named default.xbe and too large to compute a crc value).

@@ -2,6 +2,6 @@ All available skins for RCB support different views of your Rom Collection. Like
 
 In the screenshot below you can see the Confluence "Info" view with highlighted bottom panel.
 
-![http://romcollectionbrowser.googlecode.com/files/screen_Info_ChangeView.jpg](http://romcollectionbrowser.googlecode.com/files/screen_Info_ChangeView.jpg)
+![./images/screen_Info_ChangeView.jpg](./images/screen_Info_ChangeView.jpg)
 
-In the [Screenshot gallery](Gallery.md) you can see how the different views of the available skins look like.
+In the [Screenshot gallery](Gallery) you can see how the different views of the available skins look like.

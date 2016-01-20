@@ -1,7 +1,7 @@
 
 Change the skin in Addon settings:
 
-![http://romcollectionbrowser.googlecode.com/files/screen_addonsettings_general_1.1.1.jpg](http://romcollectionbrowser.googlecode.com/files/screen_addonsettings_general_1.1.1.jpg)
+![./images/screen_addonsettings_general_1.1.1.jpg](./images/screen_addonsettings_general_1.1.1.jpg)
 
 # Available RCB skins #
 ## Skins available via RCB ##
@@ -19,7 +19,7 @@ Atm these XBMC skins ship RCB specific skin files:
   * Aeon Nox (thanks to Phil65 and Big\_Noid)
 
 # Change skin #
-In [Addon settings](AddonSettingsGeneral.md) you can choose to run RCB with any of the available RCB skins regardless what skin you are using as default skin in XBMC. To use one of the built-in skins you don't have to do anything else on your side than just select the skin in RCB settings. But by default you won't see the skin specific fonts in RCB. XBMC will use the fonts of your default skin if it can't find the specific fonts. If you want to use the skin specific fonts just check the section below.
+In [Addon settings](AddonSettingsGeneral) you can choose to run RCB with any of the available RCB skins regardless what skin you are using as default skin in XBMC. To use one of the built-in skins you don't have to do anything else on your side than just select the skin in RCB settings. But by default you won't see the skin specific fonts in RCB. XBMC will use the fonts of your default skin if it can't find the specific fonts. If you want to use the skin specific fonts just check the section below.
 
 ## Optional steps to enable skin specific fonts ##
 To get the skin specific fonts working in different default skins you have to do the following:

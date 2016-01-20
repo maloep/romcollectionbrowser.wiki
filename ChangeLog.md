@@ -328,7 +328,7 @@
   * Import Options dialog
     * checkbox: Change scrapers for this run
   * stop import on general error
-  * bugfix: error with [.md](.md) in rom path name (e.g. import of wrong images)
+  * bugfix: error with []() in rom path name (e.g. import of wrong images)
     * changed file check order: 1) rom name 2) game name
   * bugfix: error when using exactly 2 scrapers per rom collection
   * MAME scraper: removed scraping of flyer images
@@ -362,7 +362,7 @@
 
 # 0.8.7 (05/2011) #
   * removed option CACHESELECTION from caching options
-  * bugfix game import: error with handling [.md](.md) in rom names
+  * bugfix game import: error with handling []() in rom names
 
 # 0.8.6 (05/2011) #
 ## General ##
@@ -498,7 +498,7 @@
   * bugfix: non-ascii chars in filenames during import
   * bugfix: unique constraint on game (name, romcollection)
   * bugfix: handle crc with leading zero
-  * bugfix: handle game names with brackets [.md](.md)
+  * bugfix: handle game names with brackets []()
 
 ## Game Launching ##
   * xbox support: able to launch emulators and xbox games

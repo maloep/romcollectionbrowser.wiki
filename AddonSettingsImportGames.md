@@ -1,6 +1,6 @@
 
 
-![http://romcollectionbrowser.googlecode.com/files/screen_addonsettings_import_1.1.1.jpg](http://romcollectionbrowser.googlecode.com/files/screen_addonsettings_import_1.1.1.jpg)
+![./images/screen_addonsettings_import_1.1.1.jpg](./images/screen_addonsettings_import_1.1.1.jpg)
 
 You can access RCBs global settings via the context menu in XBMCs addons list or the context menu inside RCB (press C on the keyboard or menu on the remote to access the context menu).
 

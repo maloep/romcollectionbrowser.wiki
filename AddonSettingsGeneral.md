@@ -1,11 +1,11 @@
 
 
-![http://romcollectionbrowser.googlecode.com/files/screen_addonsettings_general_1.1.1.jpg](http://romcollectionbrowser.googlecode.com/files/screen_addonsettings_general_1.1.1.jpg)
+![./images/screen_addonsettings_general_1.1.1.jpg](./images/screen_addonsettings_general_1.1.1.jpg)
 
 You can access RCBs global settings via the context menu in XBMCs addons list or the context menu inside RCB (press C on the keyboard or menu on the remote to access the context menu).
 
 # RCB skin #
-You can run RCB with different skins if you don't like the look and feel of the default one. Just select the skin you want in Addon settings. See section [Change skins](ChangeSkins.md) for details (e.g. how to enable skin specific fonts).
+You can run RCB with different skins if you don't like the look and feel of the default one. Just select the skin you want in Addon settings. See section [Change skins](ChangeSkins) for details (e.g. how to enable skin specific fonts).
 
 # Log Level #
 Set RCBs log level. Allowed values: ERROR, WARNING, INFO or DEBUG

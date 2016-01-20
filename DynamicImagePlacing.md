@@ -1,7 +1,7 @@
 # Dynamic Image Placing #
 RCB does not rely on a defined set of media files. The user may have small collections with only one image per game or others may have complete sets with 6 or more different image types and maybe video files. Some users want to see title screenshots as background, others prefer boxart images. With image placing you have the option to control where RCB will show which type of artwork.
 
-Detailed configuration of every available image control can be done with the `ImagePlacing` elements in config.xml. If you have built your config.xml with the wizard, RCB will have created some default options for you. You can choose which option to use in the [Edit Rom Collection dialog](EditRomCollection.md) (Browse games tab).
+Detailed configuration of every available image control can be done with the `ImagePlacing` elements in config.xml. If you have built your config.xml with the wizard, RCB will have created some default options for you. You can choose which option to use in the [Edit Rom Collection dialog](EditRomCollection) (Browse games tab).
 
 # Image Placing elements in config.xml #
 You can fully adjust the Image Placing options in config.xml. Just search for the `ImagePlacing` section like shown below. You can add new options or edit the existing ones. New options will automatically be available in the Edit Rom Collection dialog on the Browse games tab.
@@ -43,7 +43,7 @@ All available image placing options:
 
 Main Window
 
-![http://romcollectionbrowser.googlecode.com/files/screenshot_dip_mv_info2_small.jpg](http://romcollectionbrowser.googlecode.com/files/screenshot_dip_mv_info2_small.jpg)
+![./images/screenshot_dip_mv_info2_small.jpg](./images/screenshot_dip_mv_info2_small.jpg)
 
   1. fileTypeForMainViewGameInfoUpperLeft - not available in Thumbs view
   1. fileTypeForMainViewGameInfoUpperRight - not available in Thumbs view
@@ -55,7 +55,7 @@ Main Window
   1. fileTypeForMainViewBackground
 <br></li></ul>
 
-<img src='http://romcollectionbrowser.googlecode.com/files/screenshot_dip_mv_info_big.jpg' />
+<img src='./images/screenshot_dip_mv_info_big.jpg' />
 
 <ol><li>fileTypeForMainViewGameInfoBig - not available in Thumbs view<br>
 </li><li>fileTypeForGameList - not available in Info 2 view<br>

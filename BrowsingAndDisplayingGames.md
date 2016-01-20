@@ -54,7 +54,7 @@ All available image placing options:
 
 Main Window
 
-![http://romcollectionbrowser.googlecode.com/files/screenshot_dip_mv_info2_small.jpg](http://romcollectionbrowser.googlecode.com/files/screenshot_dip_mv_info2_small.jpg)
+![./images/screenshot_dip_mv_info2_small.jpg](./images/screenshot_dip_mv_info2_small.jpg)
 
   1. fileTypeForMainViewGameInfoUpperLeft - not available in Thumbs view
   1. fileTypeForMainViewGameInfoUpperRight - not available in Thumbs view
@@ -66,7 +66,7 @@ Main Window
   1. fileTypeForMainViewBackground
 <br></li></ul>
 
-<img src='http://romcollectionbrowser.googlecode.com/files/screenshot_dip_mv_info_big.jpg' />
+<img src='./images/screenshot_dip_mv_info_big.jpg' />
 
 <ol><li>fileTypeForMainViewGameInfoBig - shared with fileTypeForMainViewVideoWindowBig, not available in Thumbs view<br>
 </li><li>fileTypeForGameList - not available in Info 2 view<br>
@@ -79,7 +79,7 @@ Main Window
 
 Game Details
 
-![http://romcollectionbrowser.googlecode.com/files/screenshot_dip_gd.jpg](http://romcollectionbrowser.googlecode.com/files/screenshot_dip_gd.jpg)
+![./images/screenshot_dip_gd.jpg](./images/screenshot_dip_gd.jpg)
 
   1. fileTypeForGameInfoViewGamelist
   1. fileTypeForGameInfoViewBackground
