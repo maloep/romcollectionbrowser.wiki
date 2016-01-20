@@ -7,77 +7,77 @@ Check out the following pages if you have trouble with setting up RCB or want to
 
 > # Getting started #
 
-> ### [Installation](Installation.md) ###
+> ### [Installation](Installation) ###
 
-> ### [First use](FirstUse.md) ###
+> ### [First use](FirstUse) ###
 
-> ### [Navigation](Navigation.md) ###
+> ### [Navigation](Navigation) ###
 
-> ### [Context menu](ContextMenu.md) ###
+> ### [Context menu](ContextMenu) ###
 
-> ### [FAQ](FAQ.md) ###
+> ### [FAQ](FAQ) ###
 
 > # Configuration #
 
-> ### [Configuration wizard](ConfigurationWizard.md) ###
+> ### [Configuration wizard](ConfigurationWizard) ###
 
-> ### [Addon settings](AddonSettings.md) ###
+> ### [Addon settings](AddonSettings) ###
 
-> ### [Edit Rom Collection](EditRomCollection.md) ###
+> ### [Edit Rom Collection](EditRomCollection) ###
 
 > # Import games #
 
-> ### [Import games](ImportGames.md) ###
+> ### [Import games](ImportGames) ###
 
-> ### [Use offline game descriptions](UseOfflineGameDescriptions.md) ###
+> ### [Use offline game descriptions](UseOfflineGameDescriptions) ###
 
-> ### [How to add videos to your Rom Collection](HowToAddVideos.md) ###
+> ### [How to add videos to your Rom Collection](HowToAddVideos) ###
 
-> ### [How to add MAME roms with offline game description](HowToAddMAMEOffline.md) ###
+> ### [How to add MAME roms with offline game description](HowToAddMAMEOffline) ###
 
-> ### [How to add standalone PC games](HowToAddStandaloneGames.md) ###
+> ### [How to add standalone PC games](HowToAddStandaloneGames) ###
 
-> ### [Understanding scrapers](ScraperDetails.md) ###
+> ### [Understanding scrapers](ScraperDetails) ###
 
 > # Browse games #
 
-> ### [Change view](ChangeViews.md) ###
+> ### [Change view](ChangeViews) ###
 
-> ### [Change skin](ChangeSkins.md) ###
+> ### [Change skin](ChangeSkins) ###
 
-> ### [Game filter](GameFilter.md) ###
+> ### [Game filter](GameFilter) ###
 
-> ### [Missing info filter](MissingInfoFilter.md) ###
+> ### [Missing info filter](MissingInfoFilter) ###
 
-> ### [Enable fullscreen video browser](EnableFullscreenVideoBrowser.md) ###
+> ### [Enable fullscreen video browser](EnableFullscreenVideoBrowser) ###
 
 > # Launch games #
 
-> ### [Launch games](LaunchGames.md) ###
+> ### [Launch games](LaunchGames) ###
 
-> ### [Launch savestates](LaunchingSavestates.md) ###
+> ### [Launch savestates](LaunchingSavestates) ###
 
 > # Advanced topics #
 
-> ### [Dynamic image placing](DynamicImagePlacing.md) ###
+> ### [Dynamic image placing](DynamicImagePlacing) ###
 
-> ### [Performance settings](PerformanceSettings.md) ###
+> ### [Performance settings](PerformanceSettings) ###
 
-> ### [Skinning RCB](SkinningRCB.md) ###
+> ### [Skinning RCB](SkinningRCB) ###
 
-> ### [Creating your own description parser](CreatingYourOwnDescriptionParser.md) ###
+> ### [Creating your own description parser](CreatingYourOwnDescriptionParser) ###
 
 > # Changelog #
 
-> ### [Changelog](ChangeLog.md) ###
+> ### [Changelog](ChangeLog) ###
 
 > # Screenshot gallery #
 
-> ### [Screenshot gallery](Gallery.md) ###
+> ### [Screenshot gallery](Gallery) ###
 
 > # Roadmap #
 
-> ### [RCB Roadmap](TODO.md) ###
+> ### [RCB Roadmap](TODO) ###
 
 > # Donate #
 > > [![](https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6WHY43UNQSHFJ)
