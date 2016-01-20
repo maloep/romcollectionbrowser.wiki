@@ -17,7 +17,7 @@ XBMC writes a file "xbmc.log" that contains a lot of information what happens du
 # Known issues or common problems #
 ## General ##
 ### The program doesn't load on "No module named pysqlite2" ###
-Some distributions don't ship with prebuild pysqlite libraries. You have to get them on your own and copy them to your xbmc lib folder (e.g. /usr/local/lib/xbmc/addons/script.module.pysqlite/lib/pysqlite2). I made an extra package with these libraries if you don't want to build them yourself: http://romcollectionbrowser.googlecode.com/files/platform_libraries.zip.
+Some distributions don't ship with prebuild pysqlite libraries. You have to get them on your own and copy them to your xbmc lib folder (e.g. /usr/local/lib/xbmc/addons/script.module.pysqlite/lib/pysqlite2). I made an extra package with these libraries if you don't want to build them yourself: ./images/platform_libraries.zip.
 
 ### XBMC freezes when trying to start RCB ###
 This may happen if you accidently try to launch RCB twice. Unfortunately I did not find a way to code around this issue until now. So if you run into this issue make sure that you wait 1-2 seconds to see if RCB will start before you try it a second time.
@@ -32,7 +32,7 @@ It may also happen that you have to add your drives via XBMC File manager. It de
 
 ## Import Games ##
 ### RCB does not import any games ###
-Mostly this issue is related to configuration errors. Most common mistake is that you forgot to add a proper file mask to your Rom Collection configuration. You need to specifiy a file mask like "`*.zip`" or "`*.smc`" to let RCB find your files. You can configure the file mask on the  [Import games tab](EditRomCollectionImportGames.md) in Edit Rom Collection dialog.
+Mostly this issue is related to configuration errors. Most common mistake is that you forgot to add a proper file mask to your Rom Collection configuration. You need to specifiy a file mask like "`*.zip`" or "`*.smc`" to let RCB find your files. You can configure the file mask on the  [Import games tab](EditRomCollectionImportGames) in Edit Rom Collection dialog.
 
 In current releases it can also happen that RCB won't find any games on smb shares and when the path to your roms contains any non-ascii characters.
 

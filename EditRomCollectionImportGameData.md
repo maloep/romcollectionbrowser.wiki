@@ -1,6 +1,6 @@
 
 
-![http://romcollectionbrowser.googlecode.com/files/screen_Config_02_Import_game_data_wiki.jpg](http://romcollectionbrowser.googlecode.com/files/screen_Config_02_Import_game_data_wiki.jpg)
+![./images/screen_Config_02_Import_game_data_wiki.jpg](./images/screen_Config_02_Import_game_data_wiki.jpg)
 
 To edit your Rom Collections just launch the context menu (pressing "C" on the keyboard or "Menu" on the remote) and select "Edit Rom Collection".
 

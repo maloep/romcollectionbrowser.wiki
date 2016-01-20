@@ -1,6 +1,6 @@
 
 
-![https://romcollectionbrowser.googlecode.com/svn/wiki/screenshots/screen_editromcollection_launchgames_2.1.2.jpg](https://romcollectionbrowser.googlecode.com/svn/wiki/screenshots/screen_editromcollection_launchgames_2.1.2.jpg)
+![./images/screen_editromcollection_launchgames_2.1.2.jpg](./images/screen_editromcollection_launchgames_2.1.2.jpg)
 
 To edit your Rom Collections just launch the context menu (pressing "C" on the keyboard or "Menu" on the remote) and select "Edit Rom Collection".
 
@@ -42,7 +42,7 @@ uae -0 "MyGame_Disk1.adf" -1 "MyGame_Disk2.adf".
 # Use emulator in solo mode #
 If set to "True" RCB will try to quit XBMC before starting the emulator. After exiting the emulator you will return to XBMC. If set to "False" the emulator will be launched while XBMC is running in the background.
 
-See [Launch\_games in solo mode](LaunchGames#Launch_games_in_solo_mode.md) for details.
+See [Launch\_games in solo mode](LaunchGames#Launch_games_in_solo_mode) for details.
 
 # Use Popen to launch Emulator #
 Popen is just another way to launch emulators from XBMC. If you have trouble with launching emulators from RCB it is worth to try if this option helps to solve your issues.
@@ -51,7 +51,7 @@ Popen is just another way to launch emulators from XBMC. If you have trouble wit
 If RCB detects zip or 7z-files while launching games, it will by default extract these files and offer a selection of all available roms inside the compressed file. Some emulators support or require to get the compressed file unextracted (like MAME). In this case just set "Do not extract zip files" to "True".
 
 # Savestate path #
-The path to the savestate files of the selected Rom Collection. See [Launching savestates](LaunchingSavestates.md) for more information on how to configure launching savestates.
+The path to the savestate files of the selected Rom Collection. See [Launching savestates](LaunchingSavestates) for more information on how to configure launching savestates.
 
 # Savestate file mask #
 The file mask that will be used to search for the savestate files of the launched game in the savestate directory.

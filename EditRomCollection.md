@@ -3,10 +3,10 @@ To edit your Rom Collections just launch the context menu (pressing "C" on the k
 All Rom Collection specific configuration is stored in the file "config.xml". You will find this file in your userdata folder in "addon\_data/script.games.rom.collection.browser".
 
 See sub sections for more details
-  * [Import games](EditRomCollectionImportGames.md)
-  * [Import game data](EditRomCollectionImportGameData.md)
-  * [Browse games](EditRomCollectionBrowseGames.md)
-  * [Launch games](EditRomCollectionLaunchGames.md)
+  * [Import games](EditRomCollectionImportGames)
+  * [Import game data](EditRomCollectionImportGameData)
+  * [Browse games](EditRomCollectionBrowseGames)
+  * [Launch games](EditRomCollectionLaunchGames)
 
 # Save Config #
 Saves all changes to all Rom Collections that you made in this dialog.

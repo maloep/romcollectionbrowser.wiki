@@ -7,19 +7,19 @@ Filter controls are updated from left to right: If you select a Console, all oth
 
 In the screenshot below you can see the Confluence "Info" view with highlighted top panel.
 
-![http://romcollectionbrowser.googlecode.com/files/screen_Info_Filter.jpg](http://romcollectionbrowser.googlecode.com/files/screen_Info_Filter.jpg)
+![./images/screen_Info_Filter.jpg](./images/screen_Info_Filter.jpg)
 
 
 # Favorite function #
-With the "Favorites" button selected RCB will only display games that you have marked as favorite before (you can mark games as favorite via [context menu](ContextMenu.md)). By default RCB will also show a little star for favorite games. You can disable this in [Addon settings](AddonSettingsBrowseGames.md).
+With the "Favorites" button selected RCB will only display games that you have marked as favorite before (you can mark games as favorite via [context menu](ContextMenu)). By default RCB will also show a little star for favorite games. You can disable this in [Addon settings](AddonSettingsBrowseGames).
 
 In the screenshot below you can see the Confluence "Info2" view with a favorites selection.
 
-![http://romcollectionbrowser.googlecode.com/files/screen_Info_Favorite.jpg](http://romcollectionbrowser.googlecode.com/files/screen_Info_Favorite.jpg)
+![./images/screen_Info_Favorite.jpg](./images/screen_Info_Favorite.jpg)
 
 # Search function #
 Selecting the "Search" button will launch the XBMC keyboard to enter a search term. RCB will display all games with this search term somewhere in its name (does not have to be at the beginning of the game name). To cancel a search just select the "Search" button again and submit it without entering a search term.
 
 In the screenshot below you can see the Confluence "Info2" view with a search for "Super".
 
-![http://romcollectionbrowser.googlecode.com/files/screen_Info_Search.jpg](http://romcollectionbrowser.googlecode.com/files/screen_Info_Search.jpg)
+![./images/screen_Info_Search.jpg](./images/screen_Info_Search.jpg)
