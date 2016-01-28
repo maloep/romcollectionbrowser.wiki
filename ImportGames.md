@@ -6,7 +6,7 @@ RCB will ask you to import games after you have run through the configuration wi
 
 On every game import RCB will show an import options dialog that lets you adjust the most important import settings. You can configure in Addon settings if you want to see this dialog or want to use the settings from config.xml.
 
-![http://romcollectionbrowser.googlecode.com/files/screen_importoptions2.jpg](http://romcollectionbrowser.googlecode.com/files/screen_importoptions2.jpg)
+![./images/screen_importoptions2.jpg](./images/screen_importoptions2.jpg)
 
 # Select Rom Collection #
 You can select to import games only for one certain Rom Collection or for all Rom Collections. If you choose to import all Rom Collections the selected settings will be used for all of your Rom Collections.

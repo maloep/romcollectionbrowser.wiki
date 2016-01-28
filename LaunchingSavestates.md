@@ -3,7 +3,7 @@
 # Launching savestates #
 Some emulators (I tested with zsnes(w) and (Win)uae) support launching savestates from command line. RCB is able to detect the saved files and directly launches into the saved version of your game (try it out, its really cool).
 
-The path to your savestate files and the parameters that you need to launch your saved files can be configured on the [Launch games](EditRomCollectionLaunchGames.md) tab of the "Edit Rom Collection" dialog.
+The path to your savestate files and the parameters that you need to launch your saved files can be configured on the [Launch games](EditRomCollectionLaunchGames) tab of the "Edit Rom Collection" dialog.
 
 General note on savestates: Usually a statefile is just a complete dump of the emulated machine at the time you save it. When you launch the statefile the game will continue at the exact point that you left it the last time. This is the same like playing the game in one turn without ever reloading it. This means when you save the statefile, the emulator will save everything as is, with all errors that may have occured in the game. When you launch the savestate again these errors will remain and  it may happen that the game becomes unplayable at a certain point. So, if there is an option inside the game to save it, you should use this option from time to time. This will just save some game related properties but reloads the complete game from scratch when you start it (like rebooting a computer).
 

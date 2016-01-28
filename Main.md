@@ -1,1 +1,1 @@
-This wiki page is out of date. Go to the [Welcome](Welcome.md) page for the current version.
+This wiki page is out of date. Go to the [Welcome](Welcome) page for the current version.

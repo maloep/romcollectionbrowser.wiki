@@ -10,7 +10,7 @@ There is also a "video tuorial" available that shows how to setup the online scr
 
 # online scraping #
   1. Install RCB like described in chapter Installation
-  1. Download "Testdata 0.7.x - online scraping" (http://romcollectionbrowser.googlecode.com/files/Testdata%200.7.x%20-%20online%20scraping.zip)
+  1. Download "Testdata 0.7.x - online scraping" (./images/Testdata%200.7.x%20-%20online%20scraping.zip)
   1. Unzip it somewhere
   1. You can create a configuration file with the configuration wizard at startup. If you want to use the example config files that are shipped with the test scenario, read on:
   1. Go to the new Testdata folder
@@ -30,7 +30,7 @@ If you want to launch roms with the test scenario you have to take these additio
 
 # local data #
   1. Install RCB like described in chapter Installation
-  1. Download "Testdata 0.7.x - local data" (http://romcollectionbrowser.googlecode.com/files/Testdata%200.7.x%20-%20local%20data.zip)
+  1. Download "Testdata 0.7.x - local data" (./images/Testdata%200.7.x%20-%20local%20data.zip)
   1. Unzip it somewhere
   1. You can create a configuration file with the configuration wizard at startup. If you want to use the example config files that are shipped with the test scenario, read on:
   1. Go to the new Testdata folder

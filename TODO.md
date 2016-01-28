@@ -2,9 +2,12 @@ This TODO list / roadmap is a working document. It will change quite frequently 
 
 # wiki #
   * move images
-  * remove .md
+  * remove 
   * side menu
   * toc
+  
+# project #
+  * release
 
 # this release #
 X  * 'Game Boy Advance' and not 'Game Boy Advanced' in autoconfig
@@ -216,7 +219,7 @@ X  * 'Game Boy Advance' and not 'Game Boy Advanced' in autoconfig
 
 &lt;label&gt;
 
-$LOCALIZE[SCRIPTXXX](SCRIPTXXX.md)
+$LOCALIZE[SCRIPTXXX](SCRIPTXXX)
 
 &lt;/label&gt;
 

@@ -1,10 +1,10 @@
 
 
 # Launch games #
-If you select a game in RCB it will try to launch the game with the configured emulator or the standalone game itself. In case of emulator rom files you have to setup and configure the emulator first. Find out how to launch the emulator per command line and try out if this works without XBMC and RCB. In RCB you can configure emulator settings in [Edit Rom Collection dialog](EditRomCollectionLaunchGames.md).
+If you select a game in RCB it will try to launch the game with the configured emulator or the standalone game itself. In case of emulator rom files you have to setup and configure the emulator first. Find out how to launch the emulator per command line and try out if this works without XBMC and RCB. In RCB you can configure emulator settings in [Edit Rom Collection dialog](EditRomCollectionLaunchGames).
 
 # Launch games in solo mode #
-Solo mode means that RCB tries to quit XBMC before it launches the emulator. This is useful on small machines where running XBMC and the emulator at the same time may cause performance issues. After you quit the emulator XBMC will be restarted and automatically returns to RCB. You can turn this feature on/off in [Edit Rom Collection dialog](EditRomCollectionLaunchGames.md).
+Solo mode means that RCB tries to quit XBMC before it launches the emulator. This is useful on small machines where running XBMC and the emulator at the same time may cause performance issues. After you quit the emulator XBMC will be restarted and automatically returns to RCB. You can turn this feature on/off in [Edit Rom Collection dialog](EditRomCollectionLaunchGames).
 
 This mechanism invokes a batch (Windows) or bash (Linux) file. When you run a game in solo mode for the first time the batch (or bash) file will be copied to RCBs userdata folder (userdata/addon\_data/script.games.rom.collection.browser). Linux only: make sure the file applaunch.sh is executable. If you have problems with launching the emulator or returning to XBMC please check the commands in the file applaunch.bat (Windows) or applaunch.sh (Linux). You must be able to execute the command that is used to launch XBMC on a command line.
 

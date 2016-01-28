@@ -1,11 +1,11 @@
 # How to use offline game descriptions #
-In online scraping scenario game description will be added automatically (if available). If you want to use local (offline) game descriptions you will need description files (containing the description) and a parser configuration (tells RCB how to parse the description file format). The format of the parser configuration is explained in section [Creating your own description parser](CreatingYourOwnDescriptionParser.md).
+In online scraping scenario game description will be added automatically (if available). If you want to use local (offline) game descriptions you will need description files (containing the description) and a parser configuration (tells RCB how to parse the description file format). The format of the parser configuration is explained in section [Creating your own description parser](CreatingYourOwnDescriptionParser).
 
-Local game description and parsers are added as offline scrapers. You can add and edit offline scrapers with the [Edit Offline Scrapers](EditOfflineScrapers.md) dialog.
+Local game description and parsers are added as offline scrapers. You can add and edit offline scrapers with the [Edit Offline Scrapers](EditOfflineScrapers) dialog.
 
 # Available descriptions #
 
-You can download some (nearly) complete description files and a working parserConfig here: http://romcollectionbrowser.googlecode.com/files/gamedesc%20110420.zip. These descriptions all contain crc values, so you should not need to rename your roms to match the descriptions.
+You can download some (nearly) complete description files and a working parserConfig here: ./images/gamedesc%20110420.zip. These descriptions all contain crc values, so you should not need to rename your roms to match the descriptions.
 
 Covered platforms, number of games:
 ```

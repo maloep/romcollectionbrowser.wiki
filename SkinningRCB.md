@@ -67,7 +67,7 @@ videowindowbig
 videowindowsmall
 ```
 
-Here you can see how this is done in the current skin: [dynamic image placing](BrowsingAndDisplayingGames#dynamic_image_placing.md) (see the screenshots at the end of the page).
+Here you can see how this is done in the current skin: [dynamic image placing](BrowsingAndDisplayingGames#dynamic_image_placing) (see the screenshots at the end of the page).
 
 ## Accessing RCBs text properties ##
 It should also be possible to access all text properties in the skin.

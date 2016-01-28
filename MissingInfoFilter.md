@@ -1,6 +1,6 @@
 
 
-![http://romcollectionbrowser.googlecode.com/files/screen_missinginfofilter_1.1.1.jpg](http://romcollectionbrowser.googlecode.com/files/screen_missinginfofilter_1.1.1.jpg)
+![./images/screen_missinginfofilter_1.1.1.jpg](./images/screen_missinginfofilter_1.1.1.jpg)
 
 This one is made for completists. Usually when you scrape your game collection online you will end up with several games that have incomplete information. Some games are missing box art, some screenshots, some games won't have developer information or are lacking something else. Especially missing artwork can be annoying as you may have visible gaps while browsing through your rom collection.
 

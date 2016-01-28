@@ -2,7 +2,7 @@ If you want to browse large Rom Collections on small machines (like Revo or Xbox
 
 # Performance relevant parameters #
 ## Size of your rom collection / filter selection ##
-Loading and rendering large lists may become a problem on slow machines. I noticed that the relation of performance and number of items is not linear. E.g. if I load a list of 1000 games this takes 1-2 secs to load the list on my dev notebook. If I load around 4000 games the loading time increases up to 15-20 secs. So you should find out the magic number of items that loads in an accaptable amount of time on your system. You can try to keep your result sets below this number with the filter settings (see [Reduce result set](PerformanceSettings#Reduce_result_set.md) for more info).
+Loading and rendering large lists may become a problem on slow machines. I noticed that the relation of performance and number of items is not linear. E.g. if I load a list of 1000 games this takes 1-2 secs to load the list on my dev notebook. If I load around 4000 games the loading time increases up to 15-20 secs. So you should find out the magic number of items that loads in an accaptable amount of time on your system. You can try to keep your result sets below this number with the filter settings (see [Reduce result set](PerformanceSettings#Reduce_result_set) for more info).
 
 ## Videos in autoplay mode ##
 If you have videos with your rom collection and choose to autoplay them in the main window this could also decrease performance while browsing the list. You could also use autoplay videos only in game info window or start your videos per fullscreen browser (only in Eden).
@@ -16,7 +16,7 @@ It also matters if you store your rom collection and especially your artwork on 
 # Caching options #
 Controls RCBs caching behaviour. Allowed values: CACHEALL, CACHEITEM, CACHEITEMANDNEXT. Caching option on small machines should be CACHEITEMANDNEXT or CACHEITEM. This will only add the current items to the memory. CACHEALL is a no-go on machines with little RAM as it will lead to out of memory errors.
 
-Caching options are controlled via [Addon Settings](AddonSettings.md)
+Caching options are controlled via [Addon Settings](AddonSettings)
 
 ## CACHEALL ##
 Loads and caches all media files at startup. Best for large rom collections on fast PCs with enough RAM. Scrolling down the game list may be a bit slower with this setting because XBMC renders all images that it passes by.
@@ -33,12 +33,12 @@ You could just use the default filter settings to reduce the number of results t
 
 You could also remove the "All" entry from your filters. This is the hard way to prevent unfiltered searches. Just uncheck the "Show Filter All ..."-options in Addon settings.
 
-See [Addon Settings](AddonSettings#Browse_Games.md) for more information on these settings.
+See [Addon Settings](AddonSettings#Browse_Games) for more information on these settings.
 
 # Reduce number of displayed images #
 RCB allows you to select the types of images that are displayed in different image controls in the UI. This mechanism is called Image Placing. To reduce the number of images that are displayed while browsing your games you can adjust the `ImagePlacing` options in config.xml.
 
-See [this section in the wiki](BrowsingAndDisplayingGames#dynamic_image_placing.md) for more information about `ImagePlacing`.
+See [this section in the wiki](BrowsingAndDisplayingGames#dynamic_image_placing) for more information about `ImagePlacing`.
 
 An example for a lighweight `ImagePlacing` could look like this (no background image, only 1 screenshot):
 ```
