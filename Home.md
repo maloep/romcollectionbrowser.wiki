@@ -1,6 +1,8 @@
-With this XBMC addon you can browse and launch emulator roms and standalone games (Windows, Linux, Mac and Xbox). It will scrape game info and artwork from various online sources or imports local available game descriptions, images and videos. RCB can also parse simple text and xml files with additional game information like genre, publisher, developer, release year, etc.
+With this Kodi addon you can browse and launch emulator roms and standalone games (Windows, Linux, Mac and Xbox). It will scrape game info and artwork from various online sources or imports local available game descriptions, images and videos. RCB can also parse simple text and xml files with additional game information like genre, publisher, developer, release year, etc.
 
 Before you can launch games with RCB you have to download, install and configure one or more emulators. Find out how to launch your emulator via command line. You will need this information to launch the emulator with RCB.
+
+Newest Kodi versions (starting with Leia) have builtin Emulator support. See http://kodi.wiki/view/Kodi_Game for more details.
 
 Check out the following pages if you have trouble with setting up RCB or want to know how to enable more advanced features.
 
