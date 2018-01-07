@@ -1,6 +1,6 @@
 
 
-![./images/screenshot_rp_edit_ext.jpg](./images/screenshot_rp_edit_ext.jpg)
+![./images/screenshot_rp_edit_ext2.jpg](./images/screenshot_rp_edit_ext2.jpg)
 
 To edit your Rom Collections just launch the context menu (pressing "C" on the keyboard or "Menu" on the remote) and select "Edit Rom Collection".
 
