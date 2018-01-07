@@ -2,7 +2,7 @@ With this Kodi addon you can browse and launch emulator roms and standalone game
 
 Before you can launch games with RCB you have to download, install and configure one or more emulators. Find out how to launch your emulator via command line. You will need this information to launch the emulator with RCB.
 
-Newest Kodi versions (starting with Leia) have builtin Emulator support. See http://kodi.wiki/view/Kodi_Game for more details.
+Newest Kodi versions (starting with Leia) have builtin Emulator support. See [Kodi Game page](http://kodi.wiki/view/Kodi_Game) for more details.
 
 Check out the following pages if you have trouble with setting up RCB or want to know how to enable more advanced features.
 
