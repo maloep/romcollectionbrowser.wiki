@@ -1,6 +1,6 @@
 
 
-![./images/screen_editromcollection_launchgames_2.1.2.jpg](./images/screen_editromcollection_launchgames_2.1.2.jpg)
+![./images/screenshot_rp_edit.jpg](./images/screenshot_rp_edit.jpg)
 
 To edit your Rom Collections just launch the context menu (pressing "C" on the keyboard or "Menu" on the remote) and select "Edit Rom Collection".
 
@@ -42,7 +42,7 @@ uae -0 "MyGame_Disk1.adf" -1 "MyGame_Disk2.adf".
 # Use emulator in solo mode #
 If set to "True" RCB will try to quit XBMC before starting the emulator. After exiting the emulator you will return to XBMC. If set to "False" the emulator will be launched while XBMC is running in the background.
 
-See [Launch\_games in solo mode](LaunchGames#Launch_games_in_solo_mode) for details.
+See [Launch games in solo mode](LaunchGames#Launch_games_in_solo_mode) for details.
 
 # Use Popen to launch Emulator #
 Popen is just another way to launch emulators from XBMC. If you have trouble with launching emulators from RCB it is worth to try if this option helps to solve your issues.
@@ -71,3 +71,9 @@ You can enter any command that should be executed after launching the emulator.
 
 # Make local copy #
 If set to "True" RCB will create a local copy of your rom files at "userdata/addon\_data/script.games.rom.collection.browser/tmp". This might be useful if you have issues with launching roms from external sources. The copied files will be deleted on next run.
+
+# Use RetroPlayer #
+If set to "True" RCB will use the builtin game launcher RetroPlayer to launch the game. All config options used with external emulators will be disabled when you enable "Use RetroPlayer".
+
+# Gameclient #
+RetroPlayer knows several different gameclients (aka cores) per system. If you leave this option blank, RetroPlayer will ask you which gameclient to use on every run. If you want to launch all games of the selected system with the same gameclient you can select it here. Note: you can overwrite the gameclient per game in context menu [Context menu](ContextMenu#Set Gameclient (per Game)).

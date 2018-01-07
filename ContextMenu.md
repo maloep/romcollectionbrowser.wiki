@@ -2,7 +2,7 @@
 
 You can launch the context menu with pressing "C" on the keyboard or "Menu" on the remote.
 
-![./images/screen_context_1.1.1.jpg](./images/screen_context_1.1.1.jpg)
+![./images/screenshot_rp_context.jpg](./images/screenshot_rp_context.jpg)
 
 # Import Games #
 Starts the game import. See section [Import Games](ImportGames) for more information.
@@ -45,3 +45,6 @@ Checks if you have deleted a rom file outside of RCB and deletes the game entry 
 
 # Open Addon settings #
 Opens the [Addon Settings](AddonSettings).
+
+# Set Gameclient (per Game) #
+Only used in combination with builtin game launcher RetroPlayer. If you want to launch a game with a different gameclient than the rest of your collection, you can set the gameclient per game with this option.
