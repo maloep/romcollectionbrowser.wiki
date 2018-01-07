@@ -1,6 +1,6 @@
 
 
-![./images/screenshot_rp_edit.jpg](./images/screenshot_rp_edit.jpg)
+![./images/screenshot_rp_edit_ext.jpg](./images/screenshot_rp_edit_ext.jpg)
 
 To edit your Rom Collections just launch the context menu (pressing "C" on the keyboard or "Menu" on the remote) and select "Edit Rom Collection".
 
@@ -76,4 +76,4 @@ If set to "True" RCB will create a local copy of your rom files at "userdata/add
 If set to "True" RCB will use the builtin game launcher RetroPlayer to launch the game. All config options used with external emulators will be disabled when you enable "Use RetroPlayer".
 
 # Gameclient #
-RetroPlayer knows several different gameclients (aka cores) per system. If you leave this option blank, RetroPlayer will ask you which gameclient to use on every run. If you want to launch all games of the selected system with the same gameclient you can select it here. Note: you can overwrite the gameclient per game in context menu [Context menu](ContextMenu#Set Gameclient (per Game)).
+RetroPlayer knows several different gameclients (aka cores) per system. If you leave this option blank, RetroPlayer will ask you which gameclient to use on every run. If you want to launch all games of the selected system with the same gameclient you can select it here. Note: you can overwrite the gameclient per game in context menu [Context menu](ContextMenu#ContextMenu#set-gameclient-per-game).
