@@ -14,17 +14,17 @@ Select a platform from the list. If you don't find your platform in the list, se
 > ![./images/Wizard_Online_2.jpg](./images/Wizard_Online_2.jpg)
 
 ## Use RetroPlayer ##
-In Kodi version Leia and newer there is the option to use builtin game launcher RetroPlayer to play games for some systems. If you want to use the builtin emulator, RCB will skip all other config steps for configuring emulators. Note: RCB does not check if the builtin emulator is available for the selected system. It just checks the kodi version to guess if you can use RetroPlayer.
+In Kodi version Leia and newer there is the option to use builtin game launcher RetroPlayer to play games for some systems. If you want to use the builtin emulator, RCB will skip all other config steps for configuring emulators. Note: RCB does not check if the builtin emulator is available for the selected system. It just checks the Kodi version to guess if you can use RetroPlayer.
 
 > ![./images/screenshot_rp_wizard.jpg](./images/screenshot_rp_wizard.jpg)
 
 ## Emulator path ##
-Select the path to the emulator (executable) for the given platform.
+Select the path to the emulator (executable) for the given platform. Only shown if you not use RetroPlayer.
 
 > ![./images/Wizard_Online_3.jpg](./images/Wizard_Online_3.jpg)
 
 ## Emulator params ##
-Enter the parameters for the emulator. Use "%ROM%" as placeholder if you need to pass the rom filename to the emulator. Check section [Emulator params](EditRomCollectionLaunchGames#Emulator_Params) for a complete list of available placeholders.
+Enter the parameters for the emulator. Use "%ROM%" as placeholder if you need to pass the rom filename to the emulator. Check section [Emulator params](EditRomCollectionLaunchGames#Emulator_Params) for a complete list of available placeholders. Only shown if you not use RetroPlayer.
 
 > ![./images/Wizard_Online_4.jpg](./images/Wizard_Online_4.jpg)
 
