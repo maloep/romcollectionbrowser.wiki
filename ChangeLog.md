@@ -1,4 +1,76 @@
+# 2.1.4 (01/2018) #
+## General ##
+  * lots of refactoring (remove unused code, performance, readability, ...)  
+  * minor bug fixes
+  * add compatibility to Kodi Leia
+  * break compatibility to Kodi versions < Krypton
+  * exit script when home button is pressed
 
+## UI ##
+  * slight adjustments to Estuary UI controls
+
+## Import Games ##
+  * fix some scraper errors
+  * remove archive.vg and maws.mameworld scraper
+
+## Browse Games ##
+  * sort consoles alphabetically in filter control
+
+## Launch Games ##
+  * RetroPlayer compatibility
+
+
+# 2.1.3 (12/2016) #
+## General ##
+  * migrated from google code to github
+  * fix encodings in various places (aquiles2k)
+  * changed isfile to xbmcvfs.exists (jloper3)
+  * Modify scrapers and add test cases (bruny)
+  * Set column as TEXT in Publishers table (bruny)
+  * fix for Max folder depth bug (martyn-harris)
+  * remove perspective field from moby scraper (martyn-harris)
+  * add Mac OSX section in emu autoconfig (bruny)
+  * fixes and improvements to scrape and db update process (bruny)
+  * refactoring of config objects (bruny)
+
+## UI ##
+  * fix game boy advance platform config (aquiles2k)
+  * fix for filter headers (aquiles2k)
+  * fix for radio buttons (aquiles2k)
+  * fix gameinfo ui for non-confluence skins (aquiles2k)
+  
+
+# 2.1.2 (02/2015) #
+## General ##
+  * kodi compatibility: fix label positions in remove rom collection dialog
+  * kodi compatibility: fix label positions in edit offline scraper dialog
+  * label positioning backward compatible to gotham
+
+# 2.1.1 (02/2015) #
+## General ##
+  * kodi compatibility: fix label positions in missing info filter dialog
+
+## Browse Games ##
+  * new option: max number of games to display
+
+## Launch Games ##
+  * new option: make local copy (thanks to sklick)
+
+# 2.1.0 (02/2015) #
+## General ##
+  * kodi compatibility launch RCB from home menu shortcuts (thanks to acandido)
+  * kodi compatibility: fix label positions in dialogs (thanks to trimalchio)
+  * bugfix: developer with non-ascii characters in name was crashing the list
+  * bugfix: un-favorited games still appeared with a star on the list
+
+## Import Games ##
+  * bugfix: fix mobygames screenshot scraper (thanks to diedel)
+  * bugfix: offline descriptions have not been scanned if folders were empty
+
+## Launch Games ##
+  * kodi compatibility: update solo mode scripts to new kodi paths
+  * extract all files inside an archive (not only the game file)
+  * change default disk indicator to "_Disk.*"
 
 # 2.0.17 (06/2014) #
 ## Import Games ##
