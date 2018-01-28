@@ -2,6 +2,12 @@
 
 # Screenshot gallery #
 
+## Estuary ##
+![](./images/screen_Estuary_Info.jpg)
+![](./images/screen_Estuary_Shift.jpg)
+![](./images/screen_Estuary_InfoWindow.jpg)
+
+
 ## Confluence ##
 ![![](./images/screen_info_reworked_SNES_PubDev%20-%20preview.jpg)](./images/screen_info_reworked_SNES_PubDev.jpg)
 ![![](./images/screen_info2_reworked_small%20-%20preview.jpg)](./images/screen_info2_reworked_small.jpg)
