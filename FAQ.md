@@ -47,7 +47,7 @@ Go to your xbmc.log and search for this string: "RCB\_INFO cmd:" (without ""). T
 ### Error launching .7z file ###
 When launching .7z files RCB just shows a message box with this error message: "Error launching .7z file. Please check XBMC.log for details". This error should only occure if you have installed RCB via the repo browser. Launching .7z files requires certain libraries that are not part of XBMCs python environment. You can download RCBs latest version from the projects home page, this already includes all required libraries.
 
-If RCB ships the wrong libraries you can always get the latest release [url=https://pypi.python.org/pypi/pylzma]here[/url].
+If RCB ships the wrong libraries you can always get the latest release [here](https://pypi.python.org/pypi/pylzma).
 
 ### In solo mode I get this error: CApplication:: create() failed - Check log file and that it is writeable ###
 In latest RCB releases there is a new option in Addon settings called "Use VB script in solo mode". This option should finally solve this issue.
