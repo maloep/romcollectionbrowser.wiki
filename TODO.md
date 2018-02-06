@@ -1,55 +1,46 @@
 This TODO list / roadmap is a working document. It will change quite frequently as I am always adding, removing or reordering issues that I want to work on for the next release. If you made a request or reported an issue that you don't find on the list please remind me because chances are that I just forgot to add it.
 
 # wiki #
-  * move images
-  * remove 
   * side menu
   * toc
-  
-# project #
-  * release
 
 # this release #
-X  * 'Game Boy Advance' and not 'Game Boy Advanced' in autoconfig
   * dummyGUI instance has no attribute 'xbmcversionNo'
   * disable screensaver before launching roms
   * escape xml characters before writing files (nfo, ...)
-  * I noticed a strange thing with the "Export game database (nfo files)" function. Some of the nfo files exported don't have the Plot information even for the games that display it correctly in RCB.**
+  * Export game database (nfo files): Some of the nfo files exported don't have the Plot information even for the games that display it correctly in RCB.
 
 # next relase #
   * launch RCB with filter settings as arguments
-  * include heimdall scrapers
   * non-ascii characters in kodi
-  * it is possible to add in the selection system "Cave" "Capcom Play System 1" "Capcom Play System 2" "Capcom Play System 3" "Sammy Atomiswave" please ?
-  * Feature request - add in the ability to hard set the artwork per ROM/game. We just select the .png, .jpeg/jpg., .bmp and on we go with our lives. Same for boxfront, back. etc.
+  * new systems: "Cave" "Capcom Play System 1" "Capcom Play System 2" "Capcom Play System 3" "Sammy Atomiswave"
 
 ## reported bugs ##
   * script to fix focus issues: http://forum.kodi.tv/showthread.php?tid=70115&pid=1877457#pid1877457
   * convert skin files to 1080P
-> fix by somawhite402: http://forum.kodi.tv/showthread.php?tid=70115&pid=1901014#pid1901014
-    * patch for [issue 147](https://code.google.com/p/romcollectionbrowser/issues/detail?id=147) (arucard)
-    * new MAME offline files (1.54 by ricardo85x)
-    * differ between local and remote errors whils scraping games. Don't interrupt import on remote errors.
-    * better handling of subprocess (Application::create() error): http://forum.kodi.tv/showthread.php?tid=70115&pid=1853788#pid1853788
-    * when you have videos selected for games, whilst browsing the video will still play if the next game does not have a video.
-    * enable fullscreen video if video in small window is playing
-    * when deleting games, jump to the next game in the list (not at the beginning)
-    * after exiting games in Confluence list view the focus goes to the filter pane
-    * start RCB twice: atomic init routine
-    * XBMC frequently locks up on shutdown
-    * import games with multiple . or - causes errors (like "WCW vs. NWO - world tour") --> "." interpreted as separator
-    * still missing the possibility to define "Rom File Mask" as **.tzx.zip or**.tap.zip
-    * pylzma for python 2.7 (http://pypi.python.org/pypi/pylzma/)
-      * Linux 32bit
-      * Linux 64bit
-    * autoplay video in Info window not reliable
-    * check windowed mode with popen
-    * filter controls in Aeon Nox (1080p issue?)
-    * It seems that "/" will not work as a delimiter? Could I add that as a feature request? (offline scrapers)
-    * Is there a way to trigger the video to adjust to the focused game when the scroll bar is used?
-    * ricardo85x: I did "hacked" RCB to run FBA roms using the Virtual Boy config.
-> Could you tell me how can I rename the Virtual boy to Final burn on platform select list?
-    * Home button returns to XBMC main screen. RCB can not be started anymore.
+  * fix by somawhite402: http://forum.kodi.tv/showthread.php?tid=70115&pid=1901014#pid1901014
+  * patch for [issue 147](https://code.google.com/p/romcollectionbrowser/issues/detail?id=147) (arucard)
+  * new MAME offline files (1.54 by ricardo85x)
+  * differ between local and remote errors whils scraping games. Don't interrupt import on remote errors.
+  * better handling of subprocess (Application::create() error): http://forum.kodi.tv/showthread.php?tid=70115&pid=1853788#pid1853788
+  * when you have videos selected for games, whilst browsing the video will still play if the next game does not have a video.
+  * enable fullscreen video if video in small window is playing
+  * when deleting games, jump to the next game in the list (not at the beginning)
+  * after exiting games in Confluence list view the focus goes to the filter pane
+  * start RCB twice: atomic init routine
+  * XBMC frequently locks up on shutdown
+  * import games with multiple . or - causes errors (like "WCW vs. NWO - world tour") --> "." interpreted as separator
+  * still missing the possibility to define "Rom File Mask" as **.tzx.zip or**.tap.zip
+  * pylzma for python 2.7 (http://pypi.python.org/pypi/pylzma/)
+    * Linux 32bit
+    * Linux 64bit
+  * autoplay video in Info window not reliable
+  * check windowed mode with popen
+  * filter controls in Aeon Nox (1080p issue?)
+  * It seems that "/" will not work as a delimiter? Could I add that as a feature request? (offline scrapers)
+  * Is there a way to trigger the video to adjust to the focused game when the scroll bar is used?
+  * ricardo85x: I did "hacked" RCB to run FBA roms using the Virtual Boy config.
+  * Could you tell me how can I rename the Virtual boy to Final burn on platform select list?
 
 
 ## features ##
