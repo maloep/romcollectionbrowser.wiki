@@ -1,4 +1,4 @@
-This TODO list / roadmap is a working document. It will change quite frequently as I am always adding, removing or reordering issues that I want to work on for the next release. If you made a request or reported an issue that you don't find on the list please remind me because chances are that I just forgot to add it.
+This TODO list is obsolete. Current issues should be added to the https://github.com/maloep/romcollectionbrowser/issues page.
 
 # wiki #
   * side menu
