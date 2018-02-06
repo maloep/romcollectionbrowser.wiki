@@ -82,7 +82,7 @@ This TODO list / roadmap is a working document. It will change quite frequently 
 # Future releases #
 ### General ###
   * check for errors in scrapeonstartup
-> > --> error handling when there are errors in config?
+    * error handling when there are errors in config?
   * check how to refresh XBMC artwork cache
   * RPi support
   * backup MyGames.db and config.xml before editing or game import
@@ -153,10 +153,10 @@ This TODO list / roadmap is a working document. It will change quite frequently 
 ### Launch games ###
   * use Popen for pre and post launch commands
   * add option to use json api instead of kill command
-> > Linux
-> > wget -q -O/dev/null --header='Content-Type: application/json' --post-data='{"jsonrpc": "2.0", "method": "Application.Quit", "id":"1"}' http://localhost/jsonrpc
-> > Windows (http://sourceforge.net/projects/gnuwin32/files/wget/)
-> > "%PROGRAMFILES%\GnuWin32\bin\wget.exe" -q --header="Content-Type: application/json" --post-data="{\"jsonrpc\":\"2.0\", \"method\": \"Application.Quit\", \"id\":\"1\"}" http://localhost/jsonrpc
+    * Linux
+    * wget -q -O/dev/null --header='Content-Type: application/json' --post-data='{"jsonrpc": "2.0", "method": "Application.Quit", "id":"1"}' http://localhost/jsonrpc
+    * Windows (http://sourceforge.net/projects/gnuwin32/files/wget/)
+    * "%PROGRAMFILES%\GnuWin32\bin\wget.exe" -q --header="Content-Type: application/json" --post-data="{\"jsonrpc\":\"2.0\", \"method\": \"Application.Quit\", \"id\":\"1\"}" http://localhost/jsonrpc
   * add option to autostart RCB everytime in RCB service
   * per game emulator and config (e.g. Amiga)
   * try to write black background before launch
@@ -164,26 +164,25 @@ This TODO list / roadmap is a working document. It will change quite frequently 
 
 # Support topics #
   * check launching games (after playing a few minutes the window resize does not work anymore)
-
-> --> XBMC power saving?
-    * provide pysqlite libraries for linux
-    * "Resident Evil (USA) (Disc 1)" --> video playback issues
-    * launch other scripts while RCB is running
-    * howto openelec and xbmcbuntu
-    * http://forum.xbmc.org/showthread.php?tid=70115&pid=1593289#pid1593289
-    * http://forum.xbmc.org/showthread.php?tid=70115&pid=1714015#pid1714015
+  * XBMC power saving?
+  * provide pysqlite libraries for linux
+  * "Resident Evil (USA) (Disc 1)" --> video playback issues
+  * launch other scripts while RCB is running
+  * howto openelec and xbmcbuntu
+  * http://forum.xbmc.org/showthread.php?tid=70115&pid=1593289#pid1593289
+  * http://forum.xbmc.org/showthread.php?tid=70115&pid=1714015#pid1714015
 
 # Hints / Tipps #
   * launch games with saturn emulator ssf: http://forum.xbmc.org/showthread.php?tid=70115&pid=1429511#pid1429511
   * using RCB artwork as screensaver: http://forum.xbmc.org/showthread.php?tid=70115&pid=1431809#pid1431809
   * closing games with eventghost (and insert coin in MAME): http://forum.xbmc.org/showthread.php?tid=70115&pid=1432755#pid1432755
-> http://forum.xbmc.org/showthread.php?tid=70115&pid=1434934#pid1434934
-> http://forum.xbmc.org/showthread.php?tid=70115&pid=1435200#pid1435200
-> http://forum.xbmc.org/showthread.php?tid=70115&pid=1435476#pid1435476
-    * closing emulator on xbox360 X button: http://forum.xbmc.org/showthread.php?tid=70115&pid=1434773#pid1434773
-    * delete art with no games: http://forum.xbmc.org/showthread.php?tid=70115&pid=1439452#pid1439452
-    * http://forum.xbmc.org/showthread.php?tid=70115&pid=1697983#pid1697983 (offline descs)
-    * http://forum.xbmc.org/showthread.php?tid=70115&pid=1699360#pid1699360 (offline descs)
+  * http://forum.xbmc.org/showthread.php?tid=70115&pid=1434934#pid1434934
+  * http://forum.xbmc.org/showthread.php?tid=70115&pid=1435200#pid1435200
+  * http://forum.xbmc.org/showthread.php?tid=70115&pid=1435476#pid1435476
+  * closing emulator on xbox360 X button: http://forum.xbmc.org/showthread.php?tid=70115&pid=1434773#pid1434773
+  * delete art with no games: http://forum.xbmc.org/showthread.php?tid=70115&pid=1439452#pid1439452
+  * http://forum.xbmc.org/showthread.php?tid=70115&pid=1697983#pid1697983 (offline descs)
+  * http://forum.xbmc.org/showthread.php?tid=70115&pid=1699360#pid1699360 (offline descs)
 
 
 # string id update #
@@ -206,36 +205,9 @@ This TODO list / roadmap is a working document. It will change quite frequently 
   * background progress dialog during import
   * xbmcvfs.exists
   * dialog.notification
-  * 
-
-&lt;label&gt;
-
-$LOCALIZE[SCRIPTXXX](SCRIPTXXX)
-
-&lt;/label&gt;
-
-  --> 
-
-&lt;label&gt;
-
-$ADDON[
-
-<script\_id>
-
- 
-
-<string\_id>
-
-]
-
-Unknown end tag for &lt;/label&gt;
-
-
-
 
 # Wiki #
 ## new features ##
-  * new repository
 
 ## General ##
   * startup guide:
@@ -258,7 +230,6 @@ Unknown end tag for &lt;/label&gt;
     * scripts to disable events (LIRC.stop, LIRC.start)
       * http://forum.xbmc.org/showpost.php?p=800073&postcount=1273
       * http://forum.xbmc.org/showpost.php?p=1004261&postcount=1994
-  * Home button crashes RCB
   * encoding issues
 
 ## Improvements ##
