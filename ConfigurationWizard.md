@@ -26,7 +26,7 @@ Select a platform from the list. If you don't find your platform in the list, se
 ## Use RetroPlayer ##
 In Kodi version Leia and newer there is the option to use builtin game launcher RetroPlayer to play games for some systems. If you want to use the builtin emulator, RCB will skip all other config steps for configuring emulators. Note: RCB does not check if the builtin emulator is available for the selected system. It just checks the Kodi version to guess if you can use RetroPlayer.
 
-> <img src="./images/screen_configwizard_04c_retroplayer_2.2.0.jpg">
+> <img src="./images/screen_configwizard_04c_retroplayer_2.2.0.jpg" width="500">
 
 ## Emulator path ##
 Select the path to the emulator (executable) for the given platform. Only shown if you not use RetroPlayer.
@@ -41,12 +41,12 @@ Enter the parameters for the emulator. Use "%ROM%" as placeholder if you need to
 ## Path to your rom files ##
 Select the path to your rom files. RCB will also check all sub directories below the given path.
 
-> <img src="./images/screen_configwizard_05_roms_2.2.0.jpg" width="500">
+> <img src="./images/screen_configwizard_05_roms_2.2.0.jpg">
 
 ## Rom file mask ##
 Enter one or more file masks (comma-separated). RCB will search the rom path and all sub folders for files that match the given file mask. Make sure that you use the `*` as wildcard. E.g. use "`*`.zip,`*`.smc" to search for all zip and smc files below the given rom path.
 
-> <img src="./images/screen_configwizard_06_filemask_2.2.0.jpg" width="600">
+> <img src="./images/screen_configwizard_06_filemask_2.2.0.jpg">
 
 ## Artwork path ##
 Select the path where you want to store your artwork (or where your artwork is already stored). This folder can be empty. You should store your artwork separated per platform (Rom Collection), so there should be one folder SNES artwork, Amiga artwork or whatever.
@@ -57,7 +57,7 @@ boxback, boxfront, cartridge, clearlogo, fanart, gameplay and screenshot
 
 The user that runs xbmc needs write access to these folders. The downloaded files will be named like the rom file with the extension of the downloaded image file.
 
-> <img src="./images/screen_configwizard_07_artwork_2.2.0.jpg" width="500">
+> <img src="./images/screen_configwizard_07_artwork_2.2.0.jpg">
 
 Repeat these steps for every Rom Collection you want to add.
 
