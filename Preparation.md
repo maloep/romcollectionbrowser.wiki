@@ -11,7 +11,7 @@ Before you start using RCB you should make sure that you have everything prepare
 There are several ways how you can organize your games and artwork on your disk. It is highly recommended that you store your rom files separated on a per platform basis. I would also recommend that you separate rom files from artwork/video files.
 
 A typical folder structure might look like this:
-
+```
 games
 	snes
 		roms
@@ -19,6 +19,7 @@ games
 	n64
 		roms
 		artwork
+```
 		
 The rom folders should contain your rom files. The artwork folders can be empty at the beginning or contain artwork that you already have on your hd.
 
@@ -33,17 +34,20 @@ If you already have artwork for your games on your hd, you can tell RCB the path
 In both scenarios you can put new artwork files in these folders at any time. RCB should detect and display these files on next launch. You just need to make sure that the filenames of your artwork files match the filenames of your rom files (excluding disc indicators).
 
 So, if you have rom files named like this:
-
+```
 mygame1.n64
 mygame2.sfc
 mygame3 (USA).zip
 mygame4 (disc 1 of 2).zip
+```
 
 your corresponding artwork files should be named like this:
+```
 mygame1.png
 mygame2.png
 mygame3 (USA).png
 mygame4.png
+```
 
 ## Videos ##
 Videos are handled like other artwork files. With the difference that there is no online scraper available for video files. See [How to add videos to your Rom Collection](HowToAddVideos) for more information.
