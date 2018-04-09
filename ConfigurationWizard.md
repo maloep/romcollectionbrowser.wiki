@@ -4,7 +4,8 @@ On first run when there is no config file available RCB will ask you to create a
 
 First you have to choose a scenario: Online scraping or local data. In online scraping scenario you will usually just have a set of rom files and nothing else. RCB will scrape different web sites for game infos and artwork and adds them to your collection. In local data scenario you already have all this data somewhere on your system. In this case you just have to tell RCB where to find artwork, videos and game descriptions on your system. You can also mix both scenarios and use your local available artwork but scrape game information online. In this case you should choose the option "Game info and artwork are available locally" to tell RCB the path to your artwork.
 
-> ![./images/Wizard_Online_1.jpg](./images/Wizard_Online_1.jpg){:height="36px" width="36px"}
+> ![./images/Wizard_Online_1.jpg](<img src="./images/Wizard_Online_1.jpg" width="48">)
+
 
 # Online scraping scenario #
 
