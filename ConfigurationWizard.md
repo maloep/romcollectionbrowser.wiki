@@ -36,7 +36,7 @@ Select the path to the emulator (executable) for the given platform. Only shown 
 ## Emulator params ##
 Enter the parameters for the emulator. Use "%ROM%" as placeholder if you need to pass the rom filename to the emulator. Check section [Emulator params](EditRomCollectionLaunchGames#Emulator_Params) for a complete list of available placeholders. Only shown if you not use RetroPlayer.
 
-> <img src="./images/screen_configwizard_04b_emulatorparams_2.2.0.jpg" width="700">
+> <img src="./images/screen_configwizard_04b_emulatorparams_2.2.0.jpg" width="600">
 
 ## Path to your rom files ##
 Select the path to your rom files. RCB will also check all sub directories below the given path.
@@ -46,7 +46,7 @@ Select the path to your rom files. RCB will also check all sub directories below
 ## Rom file mask ##
 Enter one or more file masks (comma-separated). RCB will search the rom path and all sub folders for files that match the given file mask. Make sure that you use the `*` as wildcard. E.g. use "`*`.zip,`*`.smc" to search for all zip and smc files below the given rom path.
 
-> <img src="./images/screen_configwizard_06_filemask_2.2.0.jpg" width="700">
+> <img src="./images/screen_configwizard_06_filemask_2.2.0.jpg" width="600">
 
 ## Artwork path ##
 Select the path where you want to store your artwork (or where your artwork is already stored). This folder can be empty. You should store your artwork separated per platform (Rom Collection), so there should be one folder SNES artwork, Amiga artwork or whatever.
