@@ -71,12 +71,12 @@ The first steps of this wizard are equal to the online scraping scenario. You ha
 ## Local artwork type ##
 Choose an artwork type.
 
-> <img src="./images/screen_configwizard_07a_artwork_type_offline_2.2.0.jpg" width="500">
+> <img src="./images/screen_configwizard_07a_artwork_type_offline_2.2.0.jpg">
 
 ## Local artwork path ##
 Select the path to the artwork of this type. RCB will search for image files with the same names as your rom files.
 
-> <img src="./images/screen_configwizard_07b_artwork_path_offline_2.2.0.jpg" width="500">
+> <img src="./images/screen_configwizard_07b_artwork_path_offline_2.2.0.jpg">
 
 Repeat the last two steps for every artwork type you want to import
 
@@ -85,12 +85,12 @@ Repeat the last two steps for every artwork type you want to import
 ## Game description type ##
 Choose the type of description files. In current version there are two different types of oofline scrapers. MAME and Game-database-info.
 
-> <img src="./images/screen_configwizard_08_offline scraper_type_2.2.0.jpg" width="500">
+> <img src="./images/screen_configwizard_08_offline scraper_type_2.2.0.jpg">
 
 ## Game description path ##
 Select the path to your description files.
 
-> <img src="./images/screen_configwizard_09_offline scraper_path_2.2.0.jpg" width="500">
+> <img src="./images/screen_configwizard_09_offline scraper_path_2.2.0.jpg">
 
 Repeat these steps for every Rom Collection you want to add.
 
