@@ -21,7 +21,7 @@ With the third option you can mix both scenarios and use your local available ar
 ## Platform ##
 Select a platform from the list. If you don't find your platform in the list, select "Other" and type the name of your platform. Note: Some scrapers won't work properly without a known platform.
 
-> <img src="./images/screen_configwizard_03_platform_2.2.0.jpg" width="300">
+> <img src="./images/screen_configwizard_03_platform_2.2.0.jpg" width="400">
 
 ## Use RetroPlayer ##
 In Kodi version Leia and newer there is the option to use builtin game launcher RetroPlayer to play games for some systems. If you want to use the builtin emulator, RCB will skip all other config steps for configuring emulators. Note: RCB does not check if the builtin emulator is available for the selected system. It just checks the Kodi version to guess if you can use RetroPlayer.
