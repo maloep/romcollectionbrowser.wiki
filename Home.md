@@ -1,4 +1,4 @@
-With this Kodi addon you can browse and launch emulator roms and standalone games (Windows, Linux, Mac and Xbox). It will scrape game info and artwork from various online sources or imports local available game descriptions, images and videos. RCB can also parse simple text and xml files with additional game information like genre, publisher, developer, release year, etc.
+With this Kodi addon you can browse and launch emulator roms and standalone games (Windows, Linux, Mac and Android). It will scrape game info and artwork from various online sources or imports local available game descriptions, images and videos. RCB can also parse simple text and xml files with additional game information like genre, publisher, developer, release year, etc.
 
 Before you can launch games with RCB you have to download, install and configure one or more emulators. Find out how to launch your emulator via command line. You will need this information to launch the emulator with RCB.
 
@@ -7,83 +7,83 @@ Newest Kodi versions (starting with Leia) have builtin Emulator support. See [Ko
 Check out the following pages if you have trouble with setting up RCB or want to know how to enable more advanced features.
 
 
-> # Getting started #
+# Getting started #
 
-> ### [Installation](Installation) ###
+### [Installation](Installation) ###
 
-> ### [First use](FirstUse) ###
+### [First use](FirstUse) ###
 
-> ### [Navigation](Navigation) ###
+### [Navigation](Navigation) ###
 
-> ### [Context menu](ContextMenu) ###
+### [Context menu](ContextMenu) ###
 
-> ### [FAQ](FAQ) ###
+### [FAQ](FAQ) ###
 
-> # Configuration #
+# Configuration #
 
-> ### [Configuration wizard](ConfigurationWizard) ###
+### [Configuration wizard](ConfigurationWizard) ###
 
-> ### [Addon settings](AddonSettings) ###
+### [Addon settings](AddonSettings) ###
 
-> ### [Edit Rom Collection](EditRomCollection) ###
+### [Edit Rom Collection](EditRomCollection) ###
 
-> # Import games #
+# Import games #
 
-> ### [Import games](ImportGames) ###
+### [Import games](ImportGames) ###
 
-> ### [Use offline game descriptions](UseOfflineGameDescriptions) ###
+### [Use offline game descriptions](UseOfflineGameDescriptions) ###
 
-> ### [How to add videos to your Rom Collection](HowToAddVideos) ###
+### [How to add videos to your Rom Collection](HowToAddVideos) ###
 
-> ### [How to add MAME roms with offline game description](HowToAddMAMEOffline) ###
+### [How to add MAME roms with offline game description](HowToAddMAMEOffline) ###
 
-> ### [How to add standalone PC games](HowToAddStandaloneGames) ###
+### [How to add standalone PC games](HowToAddStandaloneGames) ###
 
-> ### [Understanding scrapers](ScraperDetails) ###
+### [Understanding scrapers](ScraperDetails) ###
 
-> # Browse games #
+# Browse games #
 
-> ### [Change view](ChangeViews) ###
+### [Change view](ChangeViews) ###
 
-> ### [Change skin](ChangeSkins) ###
+### [Change skin](ChangeSkins) ###
 
-> ### [Game filter](GameFilter) ###
+### [Game filter](GameFilter) ###
 
-> ### [Missing info filter](MissingInfoFilter) ###
+### [Missing info filter](MissingInfoFilter) ###
 
-> ### [Enable fullscreen video browser](EnableFullscreenVideoBrowser) ###
+### [Enable fullscreen video browser](EnableFullscreenVideoBrowser) ###
 
-> # Launch games #
+# Launch games #
 
-> ### [Launch games](LaunchGames) ###
+### [Launch games](LaunchGames) ###
 
-> ### [Launch savestates](LaunchingSavestates) ###
+### [Launch savestates](LaunchingSavestates) ###
 
-> # Advanced topics #
+# Advanced topics #
 
-> ### [Dynamic image placing](DynamicImagePlacing) ###
+### [Dynamic image placing](DynamicImagePlacing) ###
 
-> ### [Performance settings](PerformanceSettings) ###
+### [Performance settings](PerformanceSettings) ###
 
-> ### [Skinning RCB](SkinningRCB) ###
+### [Skinning RCB](SkinningRCB) ###
 
-> ### [Creating your own description parser](CreatingYourOwnDescriptionParser) ###
+### [Creating your own description parser](CreatingYourOwnDescriptionParser) ###
 
-> # Changelog #
+# Changelog #
 
-> ### [Changelog](ChangeLog) ###
+### [Changelog](ChangeLog) ###
 
-> # Screenshot gallery #
+# Screenshot gallery #
 
-> ### [Screenshot gallery](Gallery) ###
+### [Screenshot gallery](Gallery) ###
 
-> # Roadmap #
+# Roadmap #
 
-> ### [RCB Roadmap](TODO) ###
+### [RCB Roadmap](TODO) ###
 
-> # Donate #
-> > [![](https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6WHY43UNQSHFJ)
+# Donate #
+> [![](https://www.paypal.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6WHY43UNQSHFJ)
 
 
-> If you enjoy this addon you could consider to support continuous development with a small donation.
-> <br>
+If you enjoy this addon you could consider to support continuous development with a small donation.
+<br>
