@@ -2,7 +2,7 @@
 
 On first run when there is no config file available RCB will ask you to create a config file with the wizard. You can also launch the wizard anytime from context menu via "Add Rom Collection".
 
-> <img src="./images/screen_configwizard_01_init_2.2.0.jpg">
+> <img src="./images/screen_configwizard_01_init_2.2.0.jpg" width="500">
 
 First you have to choose a scenario: 
 * Scrape game info and artwork online
