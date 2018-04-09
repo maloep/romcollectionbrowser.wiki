@@ -9,6 +9,8 @@ Check out the following pages if you have trouble with setting up RCB or want to
 
 # Getting started #
 
+### [Preparation](Preparation) ###
+
 ### [Installation](Installation) ###
 
 ### [First use](FirstUse) ###

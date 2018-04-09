@@ -1,4 +1,5 @@
 **Getting started**<br>
+[Preparation](Preparation)<br>
 [Installation](Installation)<br>
 [First use](FirstUse)<br>
 [Navigation](Navigation)<br>

@@ -3,7 +3,7 @@ Videos are not downloaded automatically with the available online scrapers. But 
 
 ## Get videos from emumovies ##
   * Register at http://emumovies.com and get a monthly, yearly or life-time subscription (paid subscription is required to download videos)
-  * Download and install the [Emumovies Download Service Utility](https://emumovies.com/files/file/321-emumovies-sync/)
+  * Download and install the [Emumovies Download Service Utility](https://emumovies.com/files/category/164-emumovies-sync/)
   * Launch the Download Service Utility
   * Enter your emumovies account information
   * Select System, Path to your rom files and the path where the tool should store the downloaded artwork and videos
@@ -12,16 +12,14 @@ Videos are not downloaded automatically with the available online scrapers. But 
   * Check the artwork and video files that have been downloaded by the tool. There may also be some artwork files downloaded by the tool that RCB might have missed. So you can also use this tool to complete your already available artwork collections.
 
 ## Import existing videos into RCB ##
-RCB won't create pathes to video files with the config wizard by default. You have to add the path to your video files manually after you finished the config wizard:
+Since release 2.2.0 RCB will automatically add the path to gameplay videos in online scraping scenario. If you have set up RCB in offline scraping scenario or you want to update an existing installation, you need to do the following to add videos to RCBs configuration:
 
   * In RCB launch the context menu (pressing "C" on the keyboard or "Menu" on the remote) and go to "Edit Rom Collection"
-  * Go to the "Import game data" tab
+  * Go to the "Artwork" tab
   * Select the Rom Collection that you want to edit
   * Select "Add media path"
   * Select "gameplay (video)"
   * Browse to the path where RCB can find your game videos
   * Enter the file mask. You can leave "`%GAME%.*`" as suggested, this will find all files that are named like your rom files regardless of the file extension. You could also use something like "`%GAME%.MP4`" if you want to make sure RCB only imports .MP4 files.
   * Save the config file when you have added all video pathes for your Rom Collections
-  * Launch the context menu again and go to "Import Games"
-  * If you already scraped all data for your Rom Collections, just use the scraper "local artwork" (available since version 0.9.6). This will only check for new artwork files that are available locally. RCB won't check online ressources or update other game information.
-  * If you did not import data for this Rom Collection before you can use any scrapers you like. Your new video files will be imported together with all other data.
+  * Now you can just drop video files into your game video directory and RCB should pick them up at next launch.
