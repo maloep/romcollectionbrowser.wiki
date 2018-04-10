@@ -17,11 +17,13 @@ Here is an example how to configure RCB widget in Arctic:Zephyr (other skins sho
 <img src="./images/screen_rcbwidget_config01_2.2.0.jpg">
 
  * Make sure that the new entry is selected and go to the right side to edit your new home menu entry
- * Choose item for menu: Navigate to Add-On -> Program -> Rom Collection Browser
+ * Select "Choose item for menu"
+ * Navigate to Add-On -> Program -> Rom Collection Browser:
 <img src="./images/screen_rcbwidget_config03_2.2.0.jpg">
 
- * Label: Enter whatever you like
- * Widget: Navigate to Add-On -> Program -> Rom Collection Browser Widget
+ * Select "Label" and enter whatever you like
+ * Select "Widget"
+ * Navigate to Add-On -> Program -> Rom Collection Browser Widget:
 <img src="./images/screen_rcbwidget_config05_2.2.0.jpg">
 
  * Now you have four options available:
@@ -45,4 +47,4 @@ Here is an example how to configure RCB widget in Arctic:Zephyr (other skins sho
  * Edit the widget title if you like and confirm
  * Depending on the skin you might have more options to adjust the behaviour of the widget. But basically you are ready and can go back to the home screen.
 
-In Arctic:Zephyr your new home menu entry should look like in the above screenshot. When you click on the selected game, it will be launched with the emulator that is configured in RCB.
+In Arctic:Zephyr your new home menu entry should look like in the screenshot at the top of the page. When you click on the selected game, it will be launched with the emulator that is configured in RCB.
