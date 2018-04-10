@@ -16,11 +16,9 @@ It also matters if you store your rom collection and especially your artwork on 
 # Reduce result set #
 You could just use RCBs [game filter](GameFilter) to reduce the number of results that are displayed. RCB will save these filter settings and starts with the same filters next time you launch it. Additionally you should check the option "Prevent unfiltered search" in [Addon settings](AddonSettingsBrowseGames). As the name says this prevents accidently starting a search for all of your games at once.
 
-You could also remove the "All" entry from your filters. This is the hard way to prevent unfiltered searches. Just uncheck the "Show Filter All ..."-options in Addon settings.
+You could also remove the "All" entry from your filters. This is the hard way to prevent unfiltered searches. Just uncheck the "Show Filter All ..."-options in [Addon Settings](AddonSettingsBrowseGames).
 
-See [Addon Settings](AddonSettingsBrowseGames) for more information on these settings.
-
-Another way to limit the number of results is the option "Max number of games to display" in [Addon settings](AddonSettingsBrowseGames). As the name says this just add the specified number of games to your list. New filter searches will always search the complete database. So you can minimize the number of games with this option and do subsequent searches to get better results.
+Another way to limit the number of results is the option "Max number of games to display" in [Addon settings](AddonSettingsBrowseGames). As the name suggests this will just add the specified number of games to your list. New filter searches will always search the complete database. So you can minimize the number of games with this option and do subsequent searches to get better results.
 
 # Suppress loading of unused artwork  #
 One of the biggest performance killers in RCB is loading artwork. There are two times when RCB loads artwork: when creating the game list and when a game is selected. Especially during list creation you should suppress loading of artwork that is not required in your scenario. Not all views in RCB support artwork or clearlogo in game lists. So, if your favorite view does not require this type of artwork, you should tell RCB not to load it. This will speed up list creation noticeably. In Estuary skin the following views support the following artwork types in the game list:
