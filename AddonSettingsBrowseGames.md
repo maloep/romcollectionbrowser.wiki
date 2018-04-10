@@ -1,8 +1,18 @@
+<img src="./images/screen_addonsettings_browse_2.2.0.jpg">
 
+You can access RCBs global settings via the context menu in Kodis addons list or the context menu inside RCB (press C on the keyboard or menu on the remote to access the context menu).
 
-![./images/screen_addonsettings_browse_2.1.2.jpg](./images/screen_addonsettings_browse_2.1.2.jpg)
+# Use clearlogo as list title #
+Use this option to replace the game name in game lists with the corresponding clearlogo artwork. This feature is only available in views that display the game name in the list and only when there is enough space to display the clearlogo. In current release (2.2.0 at the time of writing) this feature is only used in Estuary views "Shift" and "Fanart". If you are using views that do not support clearlogo as list title you can disable this setting to increase performance during list creation. See section [Performance settings](PerformanceSettings) for more information.
 
-You can access RCBs global settings via the context menu in XBMCs addons list or the context menu inside RCB (press C on the keyboard or menu on the remote to access the context menu).
+# Load artwork for game lists #
+You can disable this option if you are using views that do not display any artwork in the game list to increase performance during list creation. In current release (2.2.0 at the time of writing) this is valid for Estuary views "Info 2" and "Fanart". See section [Performance settings](PerformanceSettings) for more information.
+
+# Prevent unfiltered Search #
+This will prevent RCB from showing ALL your roms without any filter criteria. If you play around with yor filter criterias it may happen that you start an unfiltered search letting RCB search for all your roms. With a large rom collection on a slow machine this will take a lot of time. You should set this option to "True" in this case.
+
+# Max number of games to display #
+With this option you can limit the number of games that are displayed in the UI. This might be useful for users with large rom collections that have issues with long loading times.
 
 # Show stars for favorites #
 If you mark games as favorites RCB may display a little star to visualize the favorite status of this game. You can enable/disable this feature here.
@@ -21,9 +31,3 @@ You can set this property to "False" to remove the entry "All" from the Publishe
 
 # Show filter All Chars #
 You can set this property to "False" to remove the entry "All" from the A-Z filter list.
-
-# Prevent unfiltered Search #
-This will prevent RCB from showing ALL your roms without any filter criteria. If you play around with yor filter criterias it may happen that you start an unfiltered search letting RCB search for all your roms. With a large rom collection on a slow machine this will take a lot of time. You should set this option to "True" in this case.
-
-# Max number of games to display #
-With this option you can limit the number of games that are displayed in the UI. This might be useful for users with large rom collections that have issues with long loading times.
