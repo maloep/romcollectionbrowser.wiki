@@ -1,5 +1,7 @@
 
 <img src="./images/screen_rcbwidget_home_arctic_2.2.0.jpg">
+Rom Collection Browser Widget in action on Arctic:Zephyrs home screen.
+
 
 To get your RCB games on Kodis home screen, you need a supplement addon called [Rom Collection Browser Widget](https://github.com/maloep/rcb-widget). This addon can be used in skins that support the skin shortcuts addon to populate games on Kodis home screen. Just download the addon and install it via zip file.
 
@@ -13,17 +15,17 @@ Here is an example how to configure RCB widget in Arctic:Zephyr (other skins sho
  * Label: Enter whatever you like
  * Widget: Navigate to Add-On -> Program -> Rom Collection Browser Widget
  * Now you have four options available:
-   - Most played roms
-   - Random roms
-   - Recently added roms
-   - Favorite roms
+    - Most played roms
+    - Random roms
+    - Recently added roms
+    - Favorite roms
   * When you select one of the above options you have three more options:
-   - All Rom Collections
-   - Random Rom Collection
-   - Select Rom Collection
+    - All Rom Collections
+    - Random Rom Collection
+    - Select Rom Collection
   * When you select "All Rom Collections" or "Random Rom Collection" just choose "Use as widget" as next option
   * When you have selected "Select Rom Collection" in previous step you will get a list of all available Rom Collections that are configured in RCB
-   - Just select one and choose "Use as widget" as next option
+    - Just select one and choose "Use as widget" as next option
   * Edit the widget title if you like and confirm
   * Depending on the skin you might have more options to adjust the behaviour of the widget. But basically you are ready and can go back to the home screen.
 
