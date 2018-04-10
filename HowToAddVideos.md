@@ -3,7 +3,7 @@ Videos are not downloaded automatically with the available online scrapers. But 
 
 ## Get videos from emumovies ##
   * Register at http://emumovies.com and get a monthly, yearly or life-time subscription (paid subscription is required to download videos)
-  * Download and install the [Emumovies Download Service Utility](https://emumovies.com/files/category/164-emumovies-sync/)
+  * Download and install the [Emumovies Download Service Utility](https://emumovies.com/files/file/321-emumovies-sync/)
   * Launch the Download Service Utility
   * Enter your emumovies account information
   * Select System, Path to your rom files and the path where the tool should store the downloaded artwork and videos
