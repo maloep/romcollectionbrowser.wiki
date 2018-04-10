@@ -21,7 +21,6 @@
 [Change skin](ChangeSkins)<br>
 [Game filter](GameFilter)<br>
 [Missing info filter](MissingInfoFilter)<br>
-[Enable fullscreen video browser](EnableFullscreenVideoBrowser)<br>
 **Launch games**<br>
 [Launch games](LaunchGames)<br>
 [Launch savestates](LaunchingSavestates)<br>
@@ -29,7 +28,6 @@
 [Dynamic image placing](DynamicImagePlacing)<br>
 [Performance settings](PerformanceSettings)<br>
 [Skinning RCB](SkinningRCB)<br>
-[Creating your own description parser](CreatingYourOwnDescriptionParser)<br>
 **Changelog**<br>
 [Changelog](ChangeLog)<br>
 **Screenshot gallery**<br>

@@ -53,8 +53,6 @@ Check out the following pages if you have trouble with setting up RCB or want to
 
 ### [Missing info filter](MissingInfoFilter) ###
 
-### [Enable fullscreen video browser](EnableFullscreenVideoBrowser) ###
-
 # Launch games #
 
 ### [Launch games](LaunchGames) ###
@@ -68,8 +66,6 @@ Check out the following pages if you have trouble with setting up RCB or want to
 ### [Performance settings](PerformanceSettings) ###
 
 ### [Skinning RCB](SkinningRCB) ###
-
-### [Creating your own description parser](CreatingYourOwnDescriptionParser) ###
 
 # Changelog #
 

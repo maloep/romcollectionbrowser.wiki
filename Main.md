@@ -1,1 +1,0 @@
-This wiki page is out of date. Go to the [Welcome](Welcome) page for the current version.
