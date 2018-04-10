@@ -1,9 +1,7 @@
 # How to use offline game descriptions #
-In online scraping scenario game description will be added automatically (if available). If you want to use local (offline) game descriptions you will need description files (containing the description).
+If you want to use local (offline) game descriptions you will need description files. Local game descriptions are added as offline scrapers in Edit Rom Collection dialog or with the config wizard on Add Rom Collection. Just select the offline scraper type (see list of available types below) and the path to the game description. Once configured, offline scrapers can be used in [Edit Rom Collection](EditRomCollectionImportGameData) dialog or in [Import Options](ImportGames) dialog just the same way as online scrapers.
 
-Local game descriptions are added as offline scrapers in Edit Rom Collection dialog or with the config wizard on Add Rom Collection. Just select the offline scraper type (see list of available types below) and the path to the game description. Configured scrapers can be used as default scraper in [Edit Rom Collection](EditRomCollectionImportGameData) dialog or in [Import Options](ImportGames) dialog.
-
-# Available descriptions #
+# Available offline scraper types #
 ## Game-database-info ##
 You can grab xml game descriptions for a lot of platforms from billyc999s github account: [link](https://github.com/billyc999/Game-database-info/tree/master/xml%20files). You can get the single files or download the complete archive with the green download button on the [start page](https://github.com/billyc999/Game-database-info). RCB only supports the xml files, so you can ignore all other formats.
 
@@ -25,6 +23,7 @@ Note: RCB does not support all artwork types out of the box. If you want to save
 
 ## Map emumovies artwork types to RCB artwork types ##
 You can add the paths to your artwork folders in RCBs [config wizard](ConfigurationWizard) or later in [Edit Rom Collection](EditRomCollectionArtwork) dialog. Here is how to map emumovies artwork types to RCBs artwork types:
+```
 	* emumovies -> RCB
     * Advert -> boxfront (only for MAME)
 	* Background -> fanart
@@ -36,5 +35,7 @@ You can add the paths to your artwork folders in RCBs [config wizard](Configurat
 	* Snap -> action
     * Title -> title
     * Video\_MP4 -> gameplay (video)
+```
 
 ## Other sources for downloading artwork ##
+You can also grab some artwork packs from [libretro-thumbnails](https://github.com/libretro/libretro-thumbnails). 
