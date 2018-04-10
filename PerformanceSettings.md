@@ -30,9 +30,9 @@ One of the biggest performance killers in RCB is loading artwork. There are two 
 |Info| X | - |
 |Info 2| - | - |
 |Fanart| - | X |
-|Shift| X | - |
+|Shift| X | X |
 X = supported
-- = not supported
+`- = not supported
 
 You can disable both artwork types with these Addon settings on [Browse Games](AddonSettingsBrowseGames) tab:
  * Use clearlogo as list title
