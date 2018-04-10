@@ -1,5 +1,5 @@
 # How to use offline game descriptions #
-If you want to use local (offline) game descriptions you will need description files. Local game descriptions are added as offline scrapers in Edit Rom Collection dialog or with the config wizard on Add Rom Collection. Just select the offline scraper type (see list of available types below) and the path to the game description. Once configured, offline scrapers can be used in [Edit Rom Collection](EditRomCollectionImportGameData) dialog or in [Import Options](ImportGames) dialog just the same way as online scrapers.
+If you want to use local (offline) game descriptions you will need description files. Local game descriptions are added as offline scrapers in [Edit Rom Collection](EditRomCollectionImportGameData) dialog or with the [config wizard](ConfigurationWizard) on Add Rom Collection. Just select the offline scraper type (see list of available types below) and the path to the game description. Once configured, offline scrapers can be used in [Edit Rom Collection](EditRomCollectionImportGameData) dialog or in [Import Options](ImportGames) dialog just the same way as online scrapers.
 
 # Available offline scraper types #
 ## Game-database-info ##
