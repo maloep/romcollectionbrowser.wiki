@@ -24,15 +24,15 @@ Note: RCB does not support all artwork types out of the box. If you want to save
 ## Map emumovies artwork types to RCB artwork types ##
 You can add the paths to your artwork folders in RCBs [config wizard](ConfigurationWizard) or later in [Edit Rom Collection](EditRomCollectionArtwork) dialog. Here is how to map emumovies artwork types to RCBs artwork types:
 ```
-	* emumovies -> RCB
+    * emumovies -> RCB
     * Advert -> boxfront (only for MAME)
-	* Background -> fanart
-	* Box -> boxfront
+    * Background -> fanart
+    * Box -> boxfront
     * Cabinet -> cabinet
-	* Cart -> cartridge
-	* Logos -> clearlogo
+    * Cart -> cartridge
+    * Logos -> clearlogo
     * Marquee -> marquee
-	* Snap -> action
+    * Snap -> action
     * Title -> title
     * Video\_MP4 -> gameplay (video)
 ```
