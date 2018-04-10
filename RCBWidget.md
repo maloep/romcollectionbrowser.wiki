@@ -18,12 +18,12 @@ Here is an example how to configure RCB widget in Arctic:Zephyr (other skins sho
 
  * Make sure that the new entry is selected and go to the right side to edit your new home menu entry
  * Select "Choose item for menu"
- * Navigate to Add-On -> Program -> Rom Collection Browser:
+ * Navigate to Add-On -> Program and select "Rom Collection Browser":
 <img src="./images/screen_rcbwidget_config03_2.2.0.jpg">
 
  * Select "Label" and enter whatever you like
  * Select "Widget"
- * Navigate to Add-On -> Program -> Rom Collection Browser Widget:
+ * Navigate to Add-On -> Program and select "Rom Collection Browser Widget":
 <img src="./images/screen_rcbwidget_config05_2.2.0.jpg">
 
  * Now you have four options available:
