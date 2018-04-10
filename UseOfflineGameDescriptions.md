@@ -38,4 +38,6 @@ You can add the paths to your artwork folders in RCBs [config wizard](Configurat
 ```
 
 ## Other sources for downloading artwork ##
-You can also grab some artwork packs from [libretro-thumbnails](https://github.com/libretro/libretro-thumbnails). 
+You can also grab some artwork packs from [libretro-thumbnails](https://github.com/libretro/libretro-thumbnails).
+
+If you know any other good sources for artwork packs, please let us know and we will add it here.
