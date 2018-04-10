@@ -1,47 +1,40 @@
 # How to use offline game descriptions #
-In online scraping scenario game description will be added automatically (if available). If you want to use local (offline) game descriptions you will need description files (containing the description) and a parser configuration (tells RCB how to parse the description file format). The format of the parser configuration is explained in section [Creating your own description parser](CreatingYourOwnDescriptionParser).
+In online scraping scenario game description will be added automatically (if available). If you want to use local (offline) game descriptions you will need description files (containing the description).
 
-Local game description and parsers are added as offline scrapers. You can add and edit offline scrapers with the [Edit Offline Scrapers](EditOfflineScrapers) dialog.
+Local game descriptions are added as offline scrapers in Edit Rom Collection dialog or with the config wizard on Add Rom Collection. Just select the offline scraper type (see list of available types below) and the path to the game description. Configured scrapers can be used as default scraper in [Edit Rom Collection](EditRomCollectionImportGameData) dialog or in [Import Options](ImportGames) dialog.
 
 # Available descriptions #
+## Game-database-info ##
+You can grab xml game descriptions for a lot of platforms from billyc999s github account: [link](https://github.com/billyc999/Game-database-info/tree/master/xml%20files). You can get the single files or download the complete archive with the green download button on the [start page](https://github.com/billyc999/Game-database-info). RCB only supports the xml files, so you can ignore all other formats.
 
-You can download some (nearly) complete description files and a working parserConfig here: ./images/gamedesc%20110420.zip. These descriptions all contain crc values, so you should not need to rename your roms to match the descriptions.
+## MAME ##
+RCB can parse the history.dat file provided by arcade-history.com. Get the latest file here: [link](https://www.arcade-history.com/index.php?page=download)
 
-Covered platforms, number of games:
-```
-Atari 2600			 774
-Atari 7800			 100
-Atari 800			1165
-ADAM		 		 189
-Amiga		 		 328
-Chip8				  49
-GBA				2386
-Intellivision			 157
-Lynx				  87
-MSX				 693
-N64				 180
-NES				1787
-NGP				   9
-NGPC				  76
-Odyssey 2			  91
-PCE				 464
-Pokemini			  11
-Sega 32X			  39
-Sega Game Gear			 311
-Sega Genesis			 968
-Sega Master System		 320
-Sega SG-1000			  67
-Sega VMU			  61
-SNES				1153
-Spectrum			 582
-Supervision			  67
-Virtualboy			  29
-Wonderswan			  33
-```
+# Add artwork #
+## Get artwork from emumovies ##
+  * Register at http://emumovies.com (paid subscription is only required to download videos)
+  * Download and install the [Emumovies Download Service Utility](https://emumovies.com/files/file/321-emumovies-sync/)
+  * Launch the Download Service Utility
+  * Enter your emumovies account information
+  * Select System, Path to your rom files and the path where the tool should store the downloaded artwork (and videos)
+  * In "Available Media" dropdown list select "- All Artwork"
+  * Go! -> This will start to download all available information found on emumovies for your roms. The download tool will automatically rename the downloaded files, so that RCB can easily match the media files with your available rom files.
+  * optional: If you also want to use game videos select your favourite video type in "Available Media" dropdown list and download again.
 
-# Descriptions assembled by users #
-[spyvsspy](http://forum.xbmc.org/showthread.php?tid=70115&pid=612640#pid612640):
-[Mame](http://jumbofiles.com/4bo7ue9f000b), [C64](http://jumbofiles.com/s6i1kve2n18t), [Amiga small](http://jumbofiles.com/kmcvpukjayn2), [Amiga big (may be problematic to parse because of its size)](http://jumbofiles.com/1ija5cepffeh), [ColecoVision](http://jumbofiles.com/ro4bfpiajjp5)
+Note: RCB does not support all artwork types out of the box. If you want to save download time and traffic just get the supported artwork types one by one.
 
-[Maleficium](http://forum.xbmc.org/showthread.php?tid=70115&pid=1736829#pid1736829):
-[MAME 0.153](http://wikisend.com/download/619858/MAME.txt), [compilation of 68 systems (28MB)](http://wikisend.com/download/148124/Rom%20Collection%20Browser%20nfo%20Files.zip)
+## Map emumovies artwork types to RCB artwork types ##
+You can add the paths to your artwork folders in RCBs [config wizard](ConfigurationWizard) or later in [Edit Rom Collection](EditRomCollectionArtwork) dialog. Here is how to map emumovies artwork types to RCBs artwork types:
+	* emumovies -> RCB
+    * Advert -> boxfront (only for MAME)
+	* Background -> fanart
+	* Box -> boxfront
+    * Cabinet -> cabinet
+	* Cart -> cartridge
+	* Logos -> clearlogo
+    * Marquee -> marquee
+	* Snap -> action
+    * Title -> title
+    * Video\_MP4 -> gameplay (video)
+
+## Other sources for downloading artwork ##
