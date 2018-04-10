@@ -13,11 +13,13 @@ Here is an example how to configure RCB widget in Arctic:Zephyr (other skins sho
  * In Kodi go to Settings -> Interface -> Skin -> Configure skin...
  * Select Customise home menu
  * On the left side you will see your available home menu items
- * To add a new entry for Games just navigate to the position where you would like to see your games and select the + sign
+ * To add a new entry for Games just navigate to the position where you would like to see your games and select the + sign:
 <img src="./images/screen_rcbwidget_config01_2.2.0.jpg">
+
  * Make sure that the new entry is selected and go to the right side to edit your new home menu entry
  * Choose item for menu: Navigate to Add-On -> Program -> Rom Collection Browser
 <img src="./images/screen_rcbwidget_config03_2.2.0.jpg">
+
  * Label: Enter whatever you like
 <img src="./images/screen_rcbwidget_config04_2.2.0.jpg">
  * Widget: Navigate to Add-On -> Program -> Rom Collection Browser Widget
