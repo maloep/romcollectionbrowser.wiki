@@ -5,6 +5,7 @@ All Rom Collection specific configuration is stored in the file "config.xml". Yo
 See sub sections for more details
   * [Import games](EditRomCollectionImportGames)
   * [Import game data](EditRomCollectionImportGameData)
+  * [Artwork](EditRomCollectionArtwork)
   * [Browse games](EditRomCollectionBrowseGames)
   * [Launch games](EditRomCollectionLaunchGames)
 

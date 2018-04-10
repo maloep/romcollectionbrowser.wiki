@@ -1,6 +1,4 @@
-
-
-![./images/screen_Config_03_Browse_games_wiki.jpg](./images/screen_Config_03_Browse_games_wiki.jpg)
+<img src="./images/screen_editrc_browse_2.2.0.jpg">
 
 To edit your Rom Collections just launch the context menu (pressing "C" on the keyboard or "Menu" on the remote) and select "Edit Rom Collection".
 
