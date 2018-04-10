@@ -51,6 +51,8 @@ Check out the following pages if you have trouble with setting up RCB or want to
 
 ### [Missing info filter](MissingInfoFilter) ###
 
+### [Home screen widget](RCBWidget) ###
+
 # Launch games #
 
 ### [Launch games](LaunchGames) ###

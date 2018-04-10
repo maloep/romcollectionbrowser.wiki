@@ -20,6 +20,7 @@
 [Change skin](ChangeSkins)<br>
 [Game filter](GameFilter)<br>
 [Missing info filter](MissingInfoFilter)<br>
+[Home screen widget](RCBWidget)<br>
 **Launch games**<br>
 [Launch games](LaunchGames)<br>
 [Launch savestates](LaunchingSavestates)<br>
