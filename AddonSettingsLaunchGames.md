@@ -23,5 +23,5 @@ With this option enabled RCB will suspend Kodi audio before launching the emulat
 # Minimize Kodi #
 With this option enabled RCB will minimze Kodi before launching the emulator and restores it when you quit the emulator. This option may be useful when you are experiencing focus issues or similar while launching emulators.
 
-# Path to emu\_autoconfig.xml (Android only) #
-With this option you can set the path to your emu\_autoconfig file that is used to autoconfigure emulators on Android devices.
+# Path to emu\_autoconfig.xml #
+With this option you can set the path to your emu\_autoconfig file that is used to autoconfigure emulators.

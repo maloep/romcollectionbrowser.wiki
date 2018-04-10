@@ -2,7 +2,7 @@
 
 You can launch the context menu with pressing "C" on the keyboard or "Menu" on the remote.
 
-![./images/screenshot_rp_context.jpg](./images/screenshot_rp_context.jpg)
+<img src="./images/screen_context_2.2.0.jpg">
 
 # Import Games #
 Starts the game import. See section [Import Games](ImportGames) for more information.
@@ -19,11 +19,8 @@ Launches the wizard to add a new Rom Collection. See section [Configuration Wiza
 # Edit Rom Collection #
 Invokes the Edit Rom Collection dialog. See section [Edit Rom Collection](EditRomCollection) for more information.
 
-# Edit Offline Scrapers #
-Invokes the Edit Offline Scrapers dialog. See section [Edit Offline Scrapers](EditOfflineScrapers) for more information.
-
 # Edit Game Command #
-This will launch the XBMC keyboard to enter a game specific command. The text that you enter will be saved with the selected game in RCBs database. This text will be used to replace the string %GAMECMD% in "Emulator params" or "Savestate params" before you launch the game. E.g. lots of Amiga games need special parameters for joyports etc. and this is a way to launch one game with mouse and keyboard support and another one with support for two joysticks.
+This will launch the Kodi keyboard to enter a game specific command. The text that you enter will be saved with the selected game in RCBs database. This text will be used to replace the string %GAMECMD% in "Emulator params" or "Savestate params" before you launch the game. E.g. lots of Amiga games need special parameters for joyports etc. and this is a way to launch one game with mouse and keyboard support and another one with support for two joysticks.
 
 # Add/Remove Game To/From Favorites #
 Adds the current selected game to your favorites. If the current game already is a favorite it will be removed from facorites.
@@ -32,7 +29,7 @@ Adds the current selected game to your favorites. If the current game already is
 Adds all games of the current filter selection to your favorites. If one or more of the games in the selection already are favorites they will be removed from favorites. All other games remain unchanged.
 
 # Export game database (nfo files) #
-This option will export your complete database to nfo files. The nfo files will be created next to your roms or in a separate folder that you can (optionally) specify in Addon settings. You can import these nfo files later with "local nfo" scraper.
+This option will export your complete database to nfo files. The nfo files will be created next to your roms or in a separate folder that you can (optionally) specify in Addon settings.
 
 # Delete Game #
 Deletes the currently selected game. This will only delete the game from RCBs database. The files on your HD keep untouched.
