@@ -13,7 +13,6 @@
 [Import games](ImportGames)<br>
 [Use offline game descriptions](UseOfflineGameDescriptions)<br>
 [How to add videos to your Rom Collection](HowToAddVideos)<br>
-[How to add MAME roms with offline game description](HowToAddMAMEOffline)<br>
 [How to add standalone PC games](HowToAddStandaloneGames)<br>
 [Understanding scrapers](ScraperDetails)<br>
 **Browse games**<br>
