@@ -21,24 +21,27 @@ Here is an example how to configure RCB widget in Arctic:Zephyr (other skins sho
 <img src="./images/screen_rcbwidget_config03_2.2.0.jpg">
 
  * Label: Enter whatever you like
-<img src="./images/screen_rcbwidget_config04_2.2.0.jpg">
  * Widget: Navigate to Add-On -> Program -> Rom Collection Browser Widget
 <img src="./images/screen_rcbwidget_config05_2.2.0.jpg">
+
  * Now you have four options available:
     - Most played roms
     - Random roms
     - Recently added roms
     - Favorite roms
 <img src="./images/screen_rcbwidget_config06_2.2.0.jpg">
+
  * When you select one of the above options you have three more options:
     - All Rom Collections
     - Random Rom Collection
     - Select Rom Collection
 <img src="./images/screen_rcbwidget_config07_2.2.0.jpg">
+
  * When you select "All Rom Collections" or "Random Rom Collection" just choose "Use as widget" as next option
  * When you have selected "Select Rom Collection" in previous step you will get a list of all available Rom Collections that are configured in RCB
     - Just select one and choose "Use as widget" as next option
 <img src="./images/screen_rcbwidget_config08_2.2.0.jpg">
+
  * Edit the widget title if you like and confirm
  * Depending on the skin you might have more options to adjust the behaviour of the widget. But basically you are ready and can go back to the home screen.
 
