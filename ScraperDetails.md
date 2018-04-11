@@ -7,13 +7,12 @@ This site collects what is provided by certain scrapers (sometimes there is not 
 # Game info #
 |Scraper|Title|Plot|Genre|Developer|Publisher|Release Year|Max Players|Rating|Media|Controller|Perspective|Region|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|thegamesdb| X | X | X | X | X | X | X | X | - | - | - | - |
+|thegamesdb| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | - | - | - | - |
 |mobygames| X | X | X | X | X | X | X | - | - | X | - | - |
 |giantbomb| X | X | X | X | X | X | - | - | - | - | - | - |
 |Game-database-info| X | X | X | X | X | X | X | X | - | - | - | - |
 |MAME| X | X | - | - | X | X | - | - | - | - | - | - |
-X = supported
-\- = not supported
+
 
 
 # Artwork (from online scrapers) #
@@ -28,7 +27,7 @@ X = supported
 # Artwork (from other sources) #
 |Scraper|3dbox|action|boxfront|boxback|cabinet|cartridge|clearlogo|fanart|marquee|screenshot|title|gameplay (video)|
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-|emumovies.com| X | X | X | - | X | X | X | X | X | - | X | X |
+|emumovies| X | X | X | - | X | X | X | X | X | - | X | X |
 |libretro-thumbnails| - | - | X | - | - | - | - | - | - | X | X | - |
 X = supported
 \- = not supported
