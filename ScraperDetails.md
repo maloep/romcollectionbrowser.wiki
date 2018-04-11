@@ -1,88 +1,37 @@
 
 
-There are different types of scrapers that are supported by RCB: scrapers in RCB can scrape online or offline (local) content and they can be built-in or external. Online scrapers will fetch information and artwork from various internet sites like thegamesdb or mobygames, offline (local) scrapers will import information and/or artwork that is already stored on your computer. Built-in scrapers are already shipped with RCB. This means you don't have to configure anything, these scrapers will always be available in RCBs import games dialog. External scrapers are new scrapers that RCB does not know when it is shipped. You have to tell RCB where it can find the game description and the parse instruction. This can be done in the config wizard or the "Edit Offline Scrapers" dialog.
+RCB supports online scrapers that will fetch information and artwork from various internet sites like thegamesdb or mobygames and offline (local) scrapers that will import information and/or artwork that is already stored on your computer.
 
-This site will explain all the built-in scrapers that are shipped with RCB. It also collects what is provided by certain scrapers (sometimes there is not more information available on the site, sometimes I just have to update my scrapers to get more info).
+This site collects what is provided by certain scrapers (sometimes there is not more information available on the site, sometimes I just have to update my scrapers to get more info).
 
-# local built-in scrapers #
-There are two special built-in scrapers that will look for local content on your computer.
-## local nfo ##
-One special scraper is the "local nfo" scraper. During a game import, RCB creates a .nfo file for every game with all scraped game information (if you did not disable this feature in Addon settings). These files can be used to rebuild your database in case of an error or if you want to change game properties. You can create or modify these files by hand.
+# Game info #
+|Scraper|Title|Plot|Genre|Developer|Publisher|Release Year|Max Players|Rating|Media|Controller|Perspective|Region|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|thegamesdb| X | X | X | X | X | X | X | X | - | - | - | - |
+|mobygames| X | X | X | X | X | X | X | - | - | X | - | - |
+|giantbomb| X | X | X | X | X | X | - | - | - | - | - | - |
+|Game-database-info| X | X | X | X | X | X | X | X | - | - | - | - |
+|MAME| X | X | - | - | X | X | - | - | - | - | - | - |
+X = supported
+\- = not supported
 
-## local artwork ##
-As the name says this scraper will just check your configured artwork folders for new files. It won't do any online searching or scraping and won't change any other game information. This is useful if you updated your artwork folders outside of RCB.
 
-# online built-in scrapers #
-Please note: all of these sites need help to update and maintain their databases. Think about registering and contributing to (one of) these projects.
-## thegamesdb ##
-http://thegamesdb.net/
-### Info ###
-  * Description
-  * Genre
-  * Developer
-  * Publisher
-  * Players
-  * ReleaseYear
+# Artwork (from online scrapers) #
+|Scraper|3dbox|action|boxfront|boxback|cabinet|cartridge|clearlogo|fanart|marquee|screenshot|title|gameplay (video)|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|thegamesdb| - | - | X | X | - | - | X | X | - | X | - | - |
+|mobygames| - | - | X | X | - | X | - | - | - | X | - | - |
+|giantbomb| - | - | X | - | - | - | - | - | - | - | - | - |
+X = supported
+\- = not supported
 
-### Artwork ###
-  * fanart
-  * boxfront
-  * boxback
-  * screenshot
+# Artwork (from other sources) #
+|Scraper|3dbox|action|boxfront|boxback|cabinet|cartridge|clearlogo|fanart|marquee|screenshot|title|gameplay (video)|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|emumovies.com| X | X | X | - | X | X | X | X | X | - | X | X |
+|libretro-thumbnails| - | - | X | - | - | - | - | - | - | X | X | - |
+X = supported
+\- = not supported
 
-## archive.vg ##
-http://archive.vg/
-### Info ###
-  * Description
-  * Genre
-  * Developer
-  * Publisher
-  * ReleaseYear
-  * Region
-
-### Artwork ###
-  * boxfront
-
-## giantbomb ##
-http://www.giantbomb.com/
-### Info ###
-  * Description
-  * Genre
-  * Developer
-  * Publisher
-  * ReleaseYear
-
-### Artwork ###
-  * screenshot
-
-## mobygames ##
-http://www.mobygames.com/
-### Info ###
-  * Description
-  * Genre
-  * Developer
-  * Publisher
-  * ReleaseYear
-
-### Artwork ###
-  * boxfront
-  * boxback
-  * screenshot
-  * cartridge
-
-## MAWS ##
-http://maws.mameworld.info
-### Info ###
-  * Description
-  * Genre
-  * Developer
-  * ReleaseYear
-  * Players
-  * Controller
-
-### Artwork ###
-  * boxfront
-  * action
-  * title
-  * marquee
-  * cabinet
+# action vs. title vs. screenshot #
+RCB know 3 different types of screenhots: action, title and screenshot. As the name suggests action screenshots show the game in action, title screenshots just show the title screen at the beginning of the game. In most cases (all except emumovies) there is no distinction between these two. So RCB just uses screenshot as artwork type. If you use emumovies as source for your artwork, you can map emumovies "Snap" to RCBs "action" artwork type like suggested [here](UseOfflineGameDescriptions#map-emumovies-artwork-types-to-rcb-artwork-types). You can choose where to show which type of artwork via RCBs [Image placing](DynamicImagePlacing) options.
