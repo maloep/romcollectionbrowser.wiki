@@ -1,6 +1,6 @@
 
 
-Note: This information is valid with version 1.1.3 (Eden) or 2.0.1 (Frodo) of the script.
+Note: Information on this page might be outdated. Reference the current implementation of RCBs default skin or contact us directly if you want to create skin files for RCB.
 
 # Skinning RCB #
 As a script RCB has full access to XBMCs skinning engine. Every view and dialog can be designed as we want it to look like. But this also means that everything HAS to be designed. Nothing will work out of the box with the views that are already shipped with the users default skin (like it is for a plugin).
