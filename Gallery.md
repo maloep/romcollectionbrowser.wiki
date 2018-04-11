@@ -3,10 +3,10 @@
 # Screenshot gallery #
 
 ## Estuary ##
-![](./images/screen_Estuary_Fanart.jpg)
+![](./images/screen_Estuary_Fanart.png)
 ![](./images/screen_Estuary_Info.jpg)
 ![](./images/screen_Estuary_Shift.jpg)
-![](./images/screen_Estuary_Shift_clearlogo.jpg)
+![](./images/screen_Estuary_Shift_clearlogo.png)
 ![](./images/screen_Estuary_InfoWindow.jpg)
 
 
