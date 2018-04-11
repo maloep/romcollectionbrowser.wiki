@@ -2,7 +2,7 @@
 
 RCB supports online scrapers that will fetch information and artwork from various internet sites like thegamesdb or mobygames and offline (local) scrapers that will import information that is already stored on your computer.
 
-This site collects what is provided by certain scrapers (sometimes there is not more information available on the site, sometimes I just have to update my scrapers to get more info).
+This site collects what is provided by certain scrapers (sometimes there is not more information available on the site/API, sometimes we may need to update our scrapers to get more info).
 
 # Game info #
 |Scraper|Title|Plot|Genre|Developer|Publisher|Release Year|Max Players|Rating|Media|Controller|Perspective|Region|
