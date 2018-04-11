@@ -39,7 +39,7 @@ Check out the following pages if you have trouble with setting up RCB or want to
 
 ### [How to add standalone PC games](HowToAddStandaloneGames) ###
 
-### [Understanding scrapers](ScraperDetails) ###
+### [Scraper Details](ScraperDetails) ###
 
 # Browse games #
 

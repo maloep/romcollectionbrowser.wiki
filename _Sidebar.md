@@ -14,7 +14,7 @@
 [Use offline game descriptions](UseOfflineGameDescriptions)<br>
 [How to add videos to your Rom Collection](HowToAddVideos)<br>
 [How to add standalone PC games](HowToAddStandaloneGames)<br>
-[Understanding scrapers](ScraperDetails)<br>
+[Scraper Details](ScraperDetails)<br>
 **Browse games**<br>
 [Change view](ChangeViews)<br>
 [Change skin](ChangeSkins)<br>
