@@ -3,8 +3,10 @@
 # Screenshot gallery #
 
 ## Estuary ##
+![](./images/screen_Estuary_Fanart.jpg)
 ![](./images/screen_Estuary_Info.jpg)
 ![](./images/screen_Estuary_Shift.jpg)
+![](./images/screen_Estuary_Shift_clearlogo.jpg)
 ![](./images/screen_Estuary_InfoWindow.jpg)
 
 
@@ -26,10 +28,6 @@
 ![![](./images/screen_Night_Showcase_preview.jpg)](./images/screen_Night_Showcase.jpg)
 ![![](./images/screen_Night_Landscape_preview.jpg)](./images/screen_Night_Landscape.jpg)
 ![![](./images/screen_Night_Files_preview.jpg)](./images/screen_Night_Files.jpg)
-
-## Carmichael ##
-![![](./images/screen_Carmichael_Landscape_preview.jpg)](./images/screen_Carmichael_Landscape.jpg)
-![![](./images/screen_Carmichael_Files_preview.jpg)](./images/screen_Carmichael_Files.jpg)
 
 ## Simplicity ##
 ![![](./images/screen_Simplicity_Info_preview.jpg)](./images/screen_Simplicity_Info.jpg) ![![](./images/screen_Simplicity_Info2_preview.jpg)](./images/screen_Simplicity_Info2.jpg)
