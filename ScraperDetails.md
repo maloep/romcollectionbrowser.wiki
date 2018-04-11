@@ -1,6 +1,6 @@
 
 
-RCB supports online scrapers that will fetch information and artwork from various internet sites like thegamesdb or mobygames and offline (local) scrapers that will import information and/or artwork that is already stored on your computer.
+RCB supports online scrapers that will fetch information and artwork from various internet sites like thegamesdb or mobygames and offline (local) scrapers that will import information that is already stored on your computer.
 
 This site collects what is provided by certain scrapers (sometimes there is not more information available on the site, sometimes I just have to update my scrapers to get more info).
 
