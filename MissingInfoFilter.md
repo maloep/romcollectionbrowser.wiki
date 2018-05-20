@@ -1,4 +1,4 @@
-<img src="./images/screen_missinginfo_2.2.0.jpg">
+<img src="./images/screen_missinginfo_2.2.1.jpg">
 
 This one is made for completists. Usually when you scrape your game collection online you will end up with several games that have incomplete information. Some games are missing box art, some screenshots, some games won't have developer information or are lacking something else. Especially missing artwork can be annoying as you may have visible gaps while browsing through your rom collection.
 
@@ -18,7 +18,7 @@ Games with missing items will not be shown while browsing the game list. It acts
 This is kind of a maintenance mode. It will only show games that are lacking information. This is useful when you want to check the accuracy of your rom collection from time to time and rescrape games with missing information.
 
 # Filter games with missing artwork #
-Add all artwork types that should be used to filter your games. Since release 2.2.0 only artwork types that are used in game lists can be used in the missing info filter.
+Add all artwork types that should be used to filter your games.
 
 ## ONE of these items missing ##
 This is used like an OR-statement. A game is matched by this filter if it is lacking ONE of the listed artwork types.

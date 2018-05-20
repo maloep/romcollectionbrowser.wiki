@@ -2,10 +2,13 @@
 
 You can launch the context menu with pressing "C" on the keyboard or "Menu" on the remote.
 
-<img src="./images/screen_context_2.2.0.jpg">
+<img src="./images/screen_context_2.2.1.jpg">
 
 # Import Games #
 Starts the game import. See section [Import Games](ImportGames) for more information.
+
+# Scan Artwork Directories #
+Scans your artwork directories for new and deleted artwork files. See section [Scan Artwork Directories](ScanArtworkDirectories) for more information.
 
 # Rescrape selected Game #
 Starts the game import for the currently selected game. Make sure that addon setting [Always rescan imported games](AddonSettingsImportGames#Always_rescan_imported_games) is enabled. See section [Import Games](ImportGames) for more information.

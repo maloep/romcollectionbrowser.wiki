@@ -19,21 +19,3 @@ You could just use RCBs [game filter](GameFilter) to reduce the number of result
 You could also remove the "All" entry from your filters. This is the hard way to prevent unfiltered searches. Just uncheck the "Show Filter All ..."-options in [Addon Settings](AddonSettingsBrowseGames).
 
 Another way to limit the number of results is the option "Max number of games to display" in [Addon settings](AddonSettingsBrowseGames). As the name suggests this will just add the specified number of games to your list. New filter searches will always search the complete database. So you can minimize the number of games with this option and do subsequent searches to get better results.
-
-# Suppress loading of unused artwork  #
-One of the biggest performance killers in RCB is loading artwork. There are two times when RCB loads artwork: when creating the game list and when a game is selected. Especially during list creation you should suppress loading of artwork that is not required in your scenario. Not all views in RCB support artwork or clearlogo in game lists. So, if your favorite view does not require this type of artwork, you should tell RCB not to load it. This will speed up list creation noticeably. In Estuary skin the following views support the following artwork types in the game list:
-
-|View|Gamelist|Clearlogo|
-|---|---|---|
-|Info| X | - |
-|Info 2| - | - |
-|Fanart| - | X |
-|Shift| X | X |
-X = supported
-\- = not supported
-
-You can disable both artwork types with these [Addon settings](AddonSettingsBrowseGames):
- * Use clearlogo as list title
- * Load artwork for game lists
-
-So, if your favorite view does not support clearlogo, just disable the first option. If your favorite view does not support Gamelist artwork, disable the second option.

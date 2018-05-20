@@ -1,12 +1,9 @@
-<img src="./images/screen_addonsettings_browse_2.2.0.jpg">
+<img src="./images/screen_addonsettings_browse_2.2.1.jpg">
 
 You can access RCBs global settings via the context menu in Kodis addons list or the context menu inside RCB (press C on the keyboard or menu on the remote to access the context menu).
 
 # Use clearlogo as list title #
-Use this option to replace the game name in game lists with the corresponding clearlogo artwork. This feature is only available in views that display the game name in the list and only when there is enough space to display the clearlogo. In current release (2.2.0 at the time of writing) this feature is only used in Estuary views "Shift" and "Fanart". If you are using views that do not support clearlogo as list title you can disable this setting to increase performance during list creation. See section [Performance settings](PerformanceSettings#suppress-loading-of-unused-artwork) for more information.
-
-# Load artwork for game lists #
-You can disable this option if you are using views that do not display any artwork in the game list to increase performance during list creation. In current release (2.2.0 at the time of writing) this is valid for Estuary views "Info 2" and "Fanart". See section [Performance settings](PerformanceSettings#suppress-loading-of-unused-artwork) for more information.
+Use this option to replace the game name in game lists with the corresponding clearlogo artwork. In current release (2.2.0 at the time of writing) this feature is only available in Estuary views "Shift" and "Fanart".
 
 # Prevent unfiltered Search #
 This will prevent RCB from showing ALL your roms without any filter criteria. If you play around with yor filter criterias it may happen that you start an unfiltered search letting RCB search for all your roms. With a large rom collection on a slow machine this will take a lot of time. You should set this option to "True" in this case.
