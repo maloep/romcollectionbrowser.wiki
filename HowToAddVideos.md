@@ -12,7 +12,7 @@ Videos are not downloaded automatically with the available online scrapers. But 
   * Check the artwork and video files that have been downloaded by the tool. There may also be some artwork files downloaded by the tool that RCB might have missed. So you can also use this tool to complete your already available artwork collections.
 
 ## Import existing videos into RCB ##
-Since release 2.2.0 RCB will automatically add the path to gameplay videos in online scraping scenario. If you have set up RCB in offline scraping scenario or you want to update an existing installation, you need to do the following to add videos to RCBs configuration:
+Since release 2.2.0 RCB will automatically add the path to gameplay videos in online scraping scenario. You just need to drop the video files in the "gameplay" folder and [rescan your artwork directories](ScanArtworkDirectories). If you have set up RCB in offline scraping scenario or you want to update an existing installation, you need to do the following to add videos to RCBs configuration:
 
   * In RCB launch the context menu (pressing "C" on the keyboard or "Menu" on the remote) and go to "Edit Rom Collection"
   * Go to the "Artwork" tab
@@ -22,4 +22,4 @@ Since release 2.2.0 RCB will automatically add the path to gameplay videos in on
   * Browse to the path where RCB can find your game videos
   * Enter the file mask. You can leave "`%GAME%.*`" as suggested, this will find all files that are named like your rom files regardless of the file extension. You could also use something like "`%GAME%.MP4`" if you want to make sure RCB only imports .MP4 files.
   * Save the config file when you have added all video pathes for your Rom Collections
-  * Now you can just drop video files into your game video directory and RCB should pick them up at next launch.
+  * Now you can just drop the video files in your game video folder and [rescan your artwork directories](ScanArtworkDirectories)

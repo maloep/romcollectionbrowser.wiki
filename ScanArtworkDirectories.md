@@ -12,5 +12,5 @@ You can select to rescan artwork directories only for one certain Rom Collection
 # Artwork Type #
 You can select to rescan artwork directories only for one certain Artwork Type or for all Artwork Types.
 
-# Import #
+# Scan Artwork #
 This will start the scan process.
