@@ -5,7 +5,7 @@
 To get your RCB games on Kodis home screen, you need a supplement addon called [Rom Collection Browser Widget](https://github.com/maloep/rcb-widget). This addon can only be used in skins that support the skin shortcuts addon. Note that the default Kodi skin Estuary does not support it.
 
 ## Installation ##
- * Download the addon from here: [link](https://github.com/maloep/rcb-widget/archive/1.0.0.zip)
+ * Download the addon from here: [link](https://github.com/maloep/rcb-widget/archive/0.2.0.zip)
  * In Kodi go to Addon manager -> Install from zip file
  
 ## Configuration ##
