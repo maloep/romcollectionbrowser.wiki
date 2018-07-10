@@ -19,6 +19,10 @@ Check out the following pages if you have trouble with setting up RCB or want to
 
 ### [Context menu](ContextMenu) ###
 
+### [View Options menu](MenuViewOptions) ###
+
+### [Actions menu](MenuActions) ###
+
 ### [FAQ](FAQ) ###
 
 # Configuration #

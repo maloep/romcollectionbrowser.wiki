@@ -4,7 +4,7 @@ This one is made for completists. Usually when you scrape your game collection o
 
 The missing info filter allows you to filter your games by missing information (artwork or game description). These filter settings will be added to all other filters that you have specified in the common filter pane (console, genre, ...). The filter is saved permanently and will be used for every game query. You can specify which items should be used to filter your games and what action should take place when the filter matches any games.
 
-In Estuary skin you can access the missing info filter on the bottom pane next to the "Change View" button.
+In Estuary skin you can access the missing info filter on the left pane in the "View Options".
 
 # Filter mode #
 The missing info filter supports 3 modes:

@@ -1,4 +1,4 @@
-To edit your Rom Collections just launch the context menu (pressing "C" on the keyboard or "Menu" on the remote) and select "Edit Rom Collection". You can edit all your Rom Collections in this dialog and changes to all Rom Collections will be saved if you select "Save changes".
+To edit your Rom Collections just fade in the options menu (pressing LEFT in vertical game lists and UP in horizontal game lists) and select "Edit Rom Collection". You can edit all your Rom Collections in this dialog and changes to all Rom Collections will be saved if you select "Save changes".
 
 All Rom Collection specific configuration is stored in the file "config.xml". You will find this file in your userdata folder in "addon\_data/script.games.rom.collection.browser".
 
@@ -16,5 +16,11 @@ When saving your configuration RCB will delete and recreate the Rom Collection c
 
 Note: With this dialog RCB only supports 1 Rom path (with several extensions) per Rom Collection! If you have edited your config manually and added different paths to your roms per Rom Collection, all pathes besides the first one will be lost.
 
+# Add Rom Collection #
+Launches the wizard to add a new Rom Collection. See section [Configuration Wizard](ConfigurationWizard) for more information. The new Rom Collections will be added to your configaration as soon as you finish the config wizard. You don't need to save changes.
+
+# Remove Rom Collection #
+Launches a dialog to select the Rom Collection to delete and the removal option. "Remove Rom Collection" has two modes: "Remove games and configuration" or "Remove games only". Both modes will remove all game relevant data from RCBs database. First mode will also remove the Rom Collection entry from RCBs configuration file. The selected Rom Collection will be removed immediately. You don't need to save changes.
+
 # Cancel #
-Closes this dialog without any changes.
+Closes this dialog without saving any changes. Please note: the actions "Add Rom Collection" and "Remove Rom Collection" automatically save the config file. This can not be undone with the "Cancel" button.

@@ -4,6 +4,8 @@
 [First use](FirstUse)<br>
 [Navigation](Navigation)<br>
 [Context menu](ContextMenu)<br>
+[View Options menu](MenuViewOptions)<br>
+[Actions menu](MenuActions)<br>
 [FAQ](FAQ)<br>
 **Configuration**<br>
 [Configuration wizard](ConfigurationWizard)<br>
