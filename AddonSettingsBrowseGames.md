@@ -1,4 +1,4 @@
-<img src="./images/screen_addonsettings_browse_2.2.1.jpg">
+<img src="./images/screen_addonsettings_browse_2.2.2.jpg">
 
 You can access RCBs global settings via the context menu in Kodis addons list or the context menu inside RCB (press C on the keyboard or menu on the remote to access the context menu).
 
@@ -15,16 +15,10 @@ With this option you can limit the number of games that are displayed in the UI.
 If you mark games as favorites RCB may display a little star to visualize the favorite status of this game. You can enable/disable this feature here.
 
 # Show filter All Consoles #
-Actually there are five filter lists to browse your rom files. Every list has an entry "All" per default. If you have a large rom collection and you try to load all your roms unfiltered this can take some time. You can set this property to "False" to remove the entry "All" from the Console filter list.
+You can set this property to "False" to remove the entry "All" from the Console filter list.
 
-# Show filter All Genres #
-You can set this property to "False" to remove the entry "All" from the Genre filter list.
+# Show scrollbar in games lists #
+Decide if you want to see scrollbars next to your game lists. Default is false.
 
-# Show filter All Years #
-You can set this property to "False" to remove the entry "All" from the Year filter list.
-
-# Show filter All Publishers #
-You can set this property to "False" to remove the entry "All" from the Publishers filter list.
-
-# Show filter All Chars #
-You can set this property to "False" to remove the entry "All" from the A-Z filter list.
+# Show navigation hint at startup #
+At startup you will see a navigation hint (E.g. "Up - Options, Down - Filter, C - Context menu"). You can decide not to show this hint.
