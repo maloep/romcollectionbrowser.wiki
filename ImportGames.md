@@ -2,7 +2,7 @@
 
 Before you can browse or launch any games in RCB you have to import them to RCBs local database. During import RCB will scan your rom folders and data folders and/or scrapes several web sites and imports all game relevant data into its database. Only the path to the rom files are imported, not the files itself. If you delete or move the files after importing, RCB can't find them anymore.
 
-RCB will ask you to import games after you have run through the configuration wizard. Or you can just launch the context menu (pressing "C" on the keyboard or "Menu" on the remote) and select "Import Games".
+RCB will ask you to import games after you have run through the configuration wizard. Or you can just launch the [Action menu](MenuActions) and select "Import Games".
 
 On every game import RCB will show an import options dialog that lets you adjust the most important import settings. You can configure in Addon settings if you want to see this dialog or want to use the deafult settings from config.xml.
 

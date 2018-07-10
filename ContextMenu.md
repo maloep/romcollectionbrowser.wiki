@@ -14,7 +14,7 @@ Starts the game import for all games that are currently shown in the list. Make 
 This will launch the Kodi keyboard to enter a game specific command. The text that you enter will be saved with the selected game in RCBs database. This text will be used to replace the string %GAMECMD% in "Emulator params" or "Savestate params" before you launch the game. E.g. lots of Amiga games need special parameters for joyports etc. and this is a way to launch one game with mouse and keyboard support and another one with support for two joysticks.
 
 # Add/Remove Game To/From Favorites #
-Adds the current selected game to your favorites. If the current game already is a favorite it will be removed from facorites.
+Adds the current selected game to your favorites. If the current game already is a favorite it will be removed from favorites.
 
 # Add/Remove Selection To/From Favorites #
 Adds all games of the current filter selection to your favorites. If one or more of the games in the selection already are favorites they will be removed from favorites. All other games remain unchanged.

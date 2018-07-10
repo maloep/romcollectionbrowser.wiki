@@ -1,7 +1,7 @@
 
 Change the skin in Addon settings:
 
-![./images/screen_addonsettings_general_2.2.0.jpg](screen_addonsettings_general_2.2.0.jpg)
+![./images/screen_addonsettings_general_2.2.0](./images/screen_addonsettings_general_2.2.0)
 
 # Available RCB skins #
 ## Skins available via RCB ##

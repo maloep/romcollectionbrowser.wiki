@@ -1,4 +1,4 @@
-All available skins for RCB support different views of your Rom Collection. Like all other lists in Kodi you can switch between List views, Fanart views and many others. In RCBs default skin the "Change View" button is placed on the left panel. You can access it from horizontal game lists with the UP button, from vertical game lists with the LEFT button.
+All available skins for RCB support different views of your Rom Collection. Like other lists in Kodi you can switch between List views, Fanart views and many others. In RCBs default skin the "Change View" button is placed on the left panel. You can access it from horizontal game lists with the UP button, from vertical game lists with the LEFT button.
 
 In the screenshot below you can see the Estuary "List" view with highlighted options panel.
 
