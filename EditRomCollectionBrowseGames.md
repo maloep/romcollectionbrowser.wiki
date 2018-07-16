@@ -1,6 +1,6 @@
-<img src="./images/screen_editrc_browse_2.2.0.jpg">
+<img src="./images/screen_editrc_browse_2.2.2.jpg">
 
-To edit your Rom Collections just launch the context menu (pressing "C" on the keyboard or "Menu" on the remote) and select "Edit Rom Collection".
+To edit your Rom Collections just fade in the options menu (pressing LEFT in vertical game lists and UP in horizontal game lists) and select "Edit Rom Collection". You can edit all your Rom Collections in this dialog and changes to all Rom Collections will be saved if you select "Save changes".
 
 # Rom Collection #
 With the Rom Collection selector you can select which Rom Collection you want to edit. All controls in the dialog will be updated with the data of the selected Rom Collection.
