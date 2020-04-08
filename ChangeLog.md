@@ -1,3 +1,13 @@
+# 2.2.4 (04/2020) #
+## Import Games ##
+  * change url to thegamesdb API (v1)
+  * remove legacy.thegamesdb.net scraper
+
+# 2.2.3 (08/2018) #
+## Import Games ##
+  * implement new thegamesdb API
+  * rename old thegamesdb scraper to legacy.thegamesdb.net
+
 # 2.2.2 (07/2018) #
 ## General ##
   * move options from bottom to left
